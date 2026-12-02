@@ -591,3 +591,15 @@ body{letter-spacing:.005em;word-spacing:.02em}
 @media print{.site-head,.site-foot,.copy,.post-foot,.tabbar,.to-edge{display:none}body{background:#fff;color:#000}.anim .reveal,.anim .steps>*{opacity:1;transform:none;animation:none}}
 
 .module{margin-top:2.6rem}.module:first-of-type{margin-top:1.4rem}.module h3{margin:.1rem 0 .3rem}.module .lede{margin:0 0 1rem;color:var(--muted,inherit)}.module .kicker{margin:0}
+
+/* ===== Recuadros del texto: atajo/truco (amarillo) e ideas de gráficos (azul) ===== */
+.prose .callout{--cb:#fbf0d6;--cl:#8a5a00;border:1px solid color-mix(in srgb,var(--cl) 35%,transparent);border-left:5px solid var(--cl);border-radius:10px;background:var(--cb);color:#2b2a26;padding:var(--s4) var(--s5);font-size:.95rem;line-height:1.55}
+.prose .callout-ideas{--cb:#e7f1fb;--cl:#1f5f9f}
+.prose .callout>*+*{margin-top:var(--s3)}
+.prose .callout .callout-title{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--cl);margin:0}
+.prose .callout ul{padding-left:1.2em;margin:0}.prose .callout li+li{margin-top:var(--s2)}
+.prose .callout pre{background:rgba(255,255,255,.55);border-color:rgba(0,0,0,.15);color:#1f1f1f}
+.prose .callout code{background:rgba(255,255,255,.55);border-color:rgba(0,0,0,.15);color:#1f1f1f}
+[data-theme="dark"] .prose .callout{--cb:#2b2616;--cl:#E7BC55;color:var(--ink)}
+[data-theme="dark"] .prose .callout-ideas{--cb:#16273a;--cl:#8DC2F5}
+[data-theme="dark"] .prose .callout pre,[data-theme="dark"] .prose .callout code{background:rgba(0,0,0,.3);border-color:var(--line);color:var(--ink)}

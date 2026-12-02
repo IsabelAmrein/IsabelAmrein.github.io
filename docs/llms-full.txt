@@ -51,6 +51,248 @@ Este proyecto reúne lo que aprendo en mi máster en Data Science e IA generativ
 - **Con proyectos pequeños.** Si no puedo hacer algo pequeño con una idea, probablemente aún no la he entendido. Algunos viven en su propia página, como el [clasificador de reciclaje](https://isabelamrein.com/es/proyectos/clasificador-reciclaje/).
 - **Con los errores a la vista.** Lo que sale mal suele enseñar más que lo que sale bien.
 
+### Cómo crear un dashboard en Power BI, paso a paso
+URL: https://isabelamrein.com/es/blog/power-bi-dashboard-paso-a-paso/
+Resumen: Guía en cinco pasos para crear un dashboard en Power BI: decidir qué se va a decidir, conectar, preparar, modelar, visualizar y compartir con seguridad, con dibujos y ejemplos de gráficos en cada paso.
+
+Un dashboard empieza mucho antes del primer gráfico y termina mucho después. Esta guía recoge, paso a paso, lo que hay que tener en cuenta para crear uno en Power BI: qué decidir antes de abrir la herramienta, cómo traer y limpiar los datos, cómo organizarlos, cómo dibujarlos y cómo compartirlos con seguridad. Tras cada explicación van unas ideas de gráficos, con un dibujo de ejemplo, para llevarlo a la práctica.
+
+## Un dashboard se construye en cinco pasos
+
+Todo parte de la cadena de la inteligencia de negocio: una pregunta, unos datos, información y una decisión. Se empieza por la necesidad, no por el gráfico. Y esa cadena se recorre en cinco pasos.
+
+
+
+## Antes de empezar: la decisión
+
+Antes de abrir Power BI hay que saber qué se va a decidir con él. Escribe cuatro cosas:
+
+1. **La pregunta:** ¿qué necesito saber?
+2. **El indicador:** ¿con qué cifra lo mido?
+3. **La audiencia:** ¿quién lo va a mirar y cuánto tiempo tiene?
+4. **La decisión:** ¿qué hará distinto quien lo vea?
+
+Esto también define qué se construye, porque no todo informe es un dashboard.
+
+·Informe de análisisDashboard de decisión
+ObjetivoExplorar y entender por qué ocurre algoVigilar y actuar con rapidez
+ExtensiónVarias páginas con detalleUna pantalla con lo esencial
+LecturaMinutos, con calmaSegundos, de un vistazo
+
+- Un dashboard para la dirección pregunta «¿vamos bien?» y necesita pocas cifras y una tendencia.
+- Uno para operaciones pregunta «¿qué ajusto mañana?» y necesita franjas, equipos y alertas.
+- Uno para análisis pregunta «¿por qué ha pasado?» y necesita detalle, filtros y matrices.
+
+Ideas de gráficosTarjeta con la cifra clave, acompañada de su variación frente al periodo anterior. Ejemplo: las ventas del mes en grande, con «+8 % frente al mes anterior» debajo.Línea de tendencia, para saber si «vamos bien». Ejemplo: las ventas de cada mes del último año, con el mes actual destacado.Barras ordenadas con las categorías que más pesan, para saber dónde actuar. Ejemplo: las ventas por familia de producto, de mayor a menor.
+
+
+
+## Paso 1: conectar
+
+Aquí se elige el origen y se traen los datos. Power BI tiene más de cien conectores: archivos (Excel, CSV, JSON, PDF), bases de datos, servicios en línea y orígenes de Microsoft Fabric.
+
+Qué tener en cuenta:
+
+- **Importar o consultar en directo.** Importar copia los datos dentro del informe: es rápido, pero es una foto del momento y para ver cambios hay que actualizar. La consulta directa no guarda copia y consulta el origen en cada interacción: depende de su velocidad y no todos los orígenes la admiten.
+- **Conectar no es actualizar.** Si el origen cambia, el informe sigue mostrando la versión anterior hasta que se actualiza. En Power BI Service se puede programar.
+- **Un origen estable.** Una dirección que apunta a una versión que cambia, o una columna renombrada en el origen, pueden romper el informe.
+- **Conoce los datos antes de usarlos.** Qué representa cada fila (una venta, un pedido completo, una visita), qué tipo de dato es cada columna y cuáles no se deben sumar, como un código.
+- **Anota lo que no podrás concluir.** Sin costes no hay beneficios, y sin datos de personas no hay perfil de clientes.
+
+Ideas de gráficosTodavía no se trata de decidir, sino de comprobar que ha llegado todo.Una tarjeta con el recuento de filas, para compararlo con el origen. Ejemplo: «12.480 filas cargadas», frente a las 12.480 que tiene el archivo original.Una tarjeta con el total de la cifra principal. Ejemplo: el total de ventas, para compararlo con el que da el sistema de origen.
+
+
+
+## Paso 2: preparar
+
+Preparar es la cocina del informe: se extraen los datos del origen sin tocarlos, se transforman y se cargan en el modelo. En Power BI eso es Power Query, y cada paso queda guardado como una receta que se repite cuando llegan datos nuevos.
+
+Qué tener en cuenta:
+
+- **Limpia lo que ensucia.** Filas vacías, espacios sobrantes, mayúsculas y minúsculas distintas, erratas, tipos de dato equivocados y errores.
+- **El orden importa.** Si quitas los duplicados antes de unificar el texto, algunos no se detectan, porque «Madrid» y «madrid » parecen valores distintos. Primero se limpia el texto y después se quitan los duplicados.
+- **Fija bien los tipos.** Un número guardado como texto no se suma, y una fecha leída como texto no se agrupa por mes.
+- **Haz una cifra de control.** Antes de diseñar, compara un total con un valor que ya conozcas. Si no cuadra, algo falla antes del dashboard.
+- **Decide cómo agregas.** El mismo campo da resultados distintos si se suma, se promedia o se cuenta, y el elemento ganador puede cambiar. Decide qué pregunta respondes antes de elegir cómo se agrega.
+
+Los síntomas más habituales y su causa:
+
+SíntomaCausa probableQué comprobar
+La suma no funcionaEl número está guardado como textoEl tipo de la columna
+Dos elementos casi igualesEspacios o mayúsculas distintas en el nombreRecortar y limpiar el texto
+Las cifras salen demasiado altasFilas duplicadas o una relación mal definidaQuitar duplicados y comparar con la cifra de control
+Las fechas no se agrupan por mesLa fecha se leyó como texto o con otro formato regionalEl tipo Fecha y la configuración regional
+El total cuadra pero el gráfico engañaAgregación equivocada, por ejemplo suma en lugar de promedioEl campo y su agregación
+La conclusión es demasiado fuerteSe dice más de lo que permiten los datosQué se puede y qué no se puede concluir
+
+Ideas de gráficosTarjetas de control: el recuento de filas y el total, comparados con el origen. Ejemplo: dos tarjetas, «Filas» y «Total de ventas», con las cifras que ya conoces.Columnas por categoría: si una categoría aparece escrita de dos formas, se ve en seguida. Ejemplo: una columna para «Madrid» y otra para «madrid », cuando deberían ser una sola.Tabla de valores distintos, para detectar erratas y duplicados. Ejemplo: la lista de ciudades que aparecen en los datos, con su recuento: si salen 12 y esperabas 8, hay que limpiar.
+
+
+
+## Paso 3: modelar
+
+Modelar es decidir cómo se organizan los datos y qué se calcula con ellos. Primero, la estructura.
+
+### Una tabla o varias
+
+Una tabla plana basta para un análisis puntual. El problema es que los datos descriptivos se repiten en cada fila, y si cambian hay que corregirlos en muchos sitios. La regla práctica: si ves los mismos datos repetidos una y otra vez, sepáralos en otra tabla.
+
+Las tablas se unen con **claves,** un código que identifica cada fila igual que el DNI identifica a cada persona: dos personas pueden llamarse igual, pero nunca tienen el mismo número. Una relación une dos tablas por una pareja de claves, y las dos columnas deben tener el mismo tipo de dato.
+
+El resultado habitual es un **modelo en estrella.**
+
+
+
+- **Los hechos** guardan lo que ocurre y se suma: una fila por venta, pedido o visita. Tienen muchas filas, números y claves.
+- **Las dimensiones** describen los hechos: qué, quién, dónde y cuándo. Tienen pocas filas y texto para filtrar y agrupar.
+
+La regla que explica casi todo: el filtro viaja del lado uno, la dimensión, hacia el lado muchos, los hechos. Por eso filtrar por un producto cambia las ventas, y no al revés. Conviene usar relaciones de uno a varios y con el filtro en una sola dirección. Las de varios a varios y en ambos sentidos se evitan salvo razón concreta, porque crean ambigüedad y ralentizan.
+
+Hay dos tablas especiales. Una tabla Calendario propia, con todos los días, sin huecos y marcada como tabla de fechas. Y, si vas a proteger datos por persona, una tabla de usuarios, sin relaciones con el resto.
+
+AtajoSi una cifra no responde a un filtro, revisa primero la relación y después la fórmula.
+
+Ideas de gráficosUna tabla o matriz de prueba, con una dimensión en las filas y la medida en los valores: el total tiene que cuadrar con el de la cifra de control. Ejemplo: las ventas por tienda en las filas y, debajo, un total que coincide con la tarjeta del total.Una tarjeta que cambie al elegir un valor en un segmentador, para comprobar que el filtro viaja. Ejemplo: elegir un producto en el segmentador y ver que el total de ventas baja.
+
+
+
+### Calcular con medidas
+
+DAX es el lenguaje de fórmulas de Power BI. Se parece al de Excel, pero apunta a columnas enteras y no a celdas, así que si llegan más filas se incluyen solas. Con él se crean tres cosas: una columna, una medida o una tabla. La primera decisión es si calcular fila a fila o sobre lo que haya filtrado.
+
+·Columna calculadaMedida
+Se calculaAl cargar los datos, fila a filaAl usar el informe, con el filtro activo
+Se guardaOcupa espacio en la tablaSolo se guarda la fórmula
+Se usa paraEjes, filtros y segmentacionesValores de tarjetas, matrices y gráficos
+
+AtajoSi vas a sumarlo o contarlo, es una medida. Si vas a agrupar o filtrar por ello, es una columna.
+
+Un ejemplo de para qué se usa: calcular el importe medio por operación a partir de dos medidas sencillas.
+
+Total = SUM(Ventas[Importe])
+Operaciones = DISTINCTCOUNT(Ventas[IdPedido])
+Media por operación = DIVIDE([Total], [Operaciones])
+
+Con el mismo enfoque se calculan otras medidas habituales: cuotas, rankings, reglas de color o comparaciones con el año anterior (estas últimas necesitan una tabla de calendario).
+
+TrucoLa IA te puede ayudar a escribir las fórmulas: cuéntale qué quieres calcular y pídele la medida. Después, comprueba el resultado contra una cifra que ya conozcas.
+
+Ideas de gráficosTarjeta con variación: el total y su cambio frente al periodo anterior. Ejemplo: «Ventas: 1,2 M€ (+8 %)», con el 8 % en verde si sube y en rojo si baja.Línea con el acumulado del año, para ver el ritmo. Ejemplo: cómo suman las ventas mes a mes desde enero, para ver si se llega al objetivo.Columnas por mes coloreadas con la medida de color: rojo, verde o gris según la regla. Ejemplo: cada mes en verde si sube más de un 5 %, en rojo si baja más de un 5 % y en gris si queda en medio.Matriz con la cuota y el puesto de cada elemento, para comparar de un vistazo. Ejemplo: una fila por vendedor, con su porcentaje sobre el total y su posición en el ranking.
+
+
+
+## Paso 4: visualizar
+
+Aquí se eligen los visuales y se sueltan los campos sobre el lienzo. Es el paso más visible, pero solo funciona si los anteriores están bien hechos.
+
+### Elige el gráfico según la pregunta
+
+La pregunta decide el gráfico, no al revés. Empieza por lo que quieres que vea quien lo mire y busca el gráfico que lo responde. Un mismo dato puede contarse de más de una forma: prueba dos y quédate con la que haga evidente el mensaje.
+
+
+
+Y tres trampas que conviene evitar:
+
+- **Circulares con muchos sectores y en 3D.** Los ángulos se deforman y no se pueden comparar sectores finos. Mejor barras ordenadas, de mayor a menor y con lo pequeño agrupado.
+- **Doble eje.** Al cambiar la escala de un eje, el cruce de las líneas se mueve aunque los datos no cambien. Mejor dos gráficos, uno sobre otro, con el mismo eje de tiempo.
+- **Ejes cortados en las barras.** En un gráfico de barras el eje debe empezar en cero, porque se compara la longitud. En uno de líneas no siempre hace falta: si empezar en cero impide ver la variación, se inicia en un valor lógico.
+
+Y una precaución más: evita llenar la página de tarjetas sin contexto.
+
+### Diseña la página
+
+Con el gráfico elegido, falta decidir dónde va cada cosa y cómo se ve.
+
+
+
+- **Jerarquía visual:** lo importante arriba a la izquierda, una idea por página, de 5 a 7 elementos y los filtros siempre en el mismo sitio.
+- **Color con propósito:** gris para el contexto y un solo acento; un color, un significado, y nunca solo rojo y verde.
+- **Menos tinta:** fuera cuadrícula, bordes y leyendas innecesarias, y cifras redondeadas («12,4 K» en lugar de «12.384,27»).
+- **Títulos que dicen el mensaje:** «Las ventas se duplican entre enero y junio» cuenta más que «Ventas por mes»; comprueba que sea cierto.
+
+TrucoPara probar la jerarquía, entorna los ojos ante la página: lo que sigas viendo es lo que has destacado.
+
+Ideas de gráficosUna cifra clave grande arriba a la izquierda, con dos tarjetas de apoyo al lado. Ejemplo: las ventas del mes en grande y, a su lado, el número de pedidos y el importe medio.Un gráfico principal en el centro y uno de apoyo más pequeño. Ejemplo: la evolución mensual de las ventas como gráfico principal y, al lado, las ventas por categoría.Un acento sobre el elemento del mensaje, una barra o un punto de la línea, y el resto en gris. Ejemplo: en un gráfico de barras por zona, la zona que más cae en un color y las demás en gris.Una tabla de detalle al final, para quien quiera comprobar. Ejemplo: una tabla con las ventas de cada producto, debajo de los gráficos.
+
+
+
+### Añade interacción con propósito
+
+Cada interacción debe responder a una pregunta de quien lee el informe, no lucirse.
+
+InteracciónPara qué sirveCuidado con
+SegmentadorCambiar el contexto de toda la páginaMás de tres confunden
+Resaltado cruzadoVer cómo se relacionan los visualesEfectos inesperados: se controla en las interacciones de edición
+Drill downPasar del resumen al detalleNecesita una jerarquía bien definida
+Tooltip de páginaDar contexto sin ocupar espacioSolo se ve al pasar el ratón: el mensaje principal va siempre a la vista
+Drill-throughLlegar con clic derecho a una página de detalle ya filtradaEs una página oculta: hay que avisar de que existe
+Marcadores y botonesAlternar vistas en el mismo espacioCuestan de mantener
+Parámetro de camposQue quien lee elija qué medida ve, con un título dinámico que lo cuentePocas medidas y con nombres claros
+
+Dos reglas más. La primera: si el lector debe poder cambiar un filtro, va un segmentador; si es una condición fija, va en el panel de filtros. Los segmentadores se pueden sincronizar entre páginas. La segunda: más detalle no siempre es mejor, porque un nivel con decenas de filas no se lee de un vistazo.
+
+Ideas de gráficosBarras con drill down: de la categoría al producto con un clic. Ejemplo: barras de ventas por categoría; al pulsar una, aparecen sus productos.Matriz que se expande: de grupo a elemento, con color según una regla. Ejemplo: países que se abren en ciudades, con el crecimiento en verde o en rojo.Mapa de burbujas con ficha emergente: al pasar el ratón sale un resumen de cuatro cifras. Ejemplo: un mapa con una burbuja por tienda; al pasar por una, salen sus ventas, su importe medio, su puesto y su crecimiento.Árbol de descomposición, para explorar de dónde viene una cifra, nivel a nivel. Ejemplo: de las ventas totales a la categoría y de la categoría al producto.Narrativa inteligente: un texto automático que resume la página y se recalcula con los filtros. Se revisa antes de enseñarlo. Ejemplo: «Las ventas han crecido un 8 % respecto al mes anterior, y la categoría que más aporta es…».
+
+
+
+## Paso 5: analizar y compartir
+
+Un dashboard que no se puede leer, o en el que no se confía, no se usa. Este último paso tiene tres partes.
+
+### Escribe los hallazgos
+
+Convierte las cifras en pocos hallazgos, cada uno con su dato y su acción: dónde se concentra el negocio, quién crece y quién cae, dónde está la diferencia.
+
+Si distintos departamentos usan el informe, una página por audiencia ayuda: la ejecutiva con las cifras clave y la operativa, por ejemplo, sin ninguna cifra de dinero.
+
+### Protege lo que no todos deben ver
+
+Cada persona debe ver solo lo que le corresponde, aunque el informe sea el mismo. Y ocultar un visual no es seguridad: los datos siguen ahí y se puede volver a mostrar.
+
+La seguridad por filas se define en el modelo con roles. Un rol tiene un nombre, una tabla y una condición que decide qué filas pasan, y el filtro viaja por las relaciones hasta los hechos. Hay dos formas de hacerlo:
+
+- **Roles estáticos,** uno por grupo. Son fáciles de entender, pero cada persona se asigna a mano y hay que moverla si cambia de grupo.
+- **Un único rol dinámico,** que lee el correo de quien abre el informe y lo busca en la tabla de usuarios. Añadir a alguien es añadir una fila.
+
+Dos medidas permiten además que la misma página enseñe cosas distintas. Una devuelve el perfil de quien abre el informe, buscándolo en la tabla de usuarios. Otra vale 1 solo para el perfil que puede ver el detalle, y un filtro sobre ella hace que ese visual solo aparezca para esa persona.
+
+Para repartir el informe hay tres mecanismos que conviene no confundir.
+
+MecanismoQué decideDónde se configura
+Audiencia de la aplicaciónQué informes ve cada grupoEn Power BI Service, dentro de la aplicación
+Rol de seguridad por filasQué filas ve dentro de un informeEn el modelo, y se asigna en Service
+Acceso al área de trabajoTodo el contenido, sin ocultar nadaEn el área de trabajo, con un rol de miembro
+
+Una advertencia práctica: quien puede editar el área de trabajo ve todos los datos, así que los roles se prueban siempre con una cuenta que solo tenga permiso de lectura.
+
+### Revisa antes de compartir
+
+Un buen test es el de los cinco segundos: se enseña el dashboard durante cinco segundos y se pregunta qué mensaje se llevan. Lo habitual es que casi nadie recuerde uno, porque el informe tiene datos pero no dice nada. Después, una lista de revisión en tres bloques.
+
+MensajeVisualFiabilidad
+¿Se entiende en 5 segundos?¿Es el gráfico adecuado a la pregunta?¿Las cifras de control cuadran?
+¿Hay una pregunta y una audiencia?¿Hay un acento y el resto en gris?¿Se ven el origen y la fecha de actualización?
+¿Cada título dice algo?¿Las barras empiezan en cero?¿Se entiende sin depender del color?
+¿Se ve primero lo importante?¿Sobra algún ruido?¿Funcionan las interacciones?
+
+La accesibilidad también cuenta: contraste alto, letra legible, texto alternativo en los visuales clave y un orden de tabulación lógico. Y la fiabilidad: el criterio de cálculo explicado y, si procede, la etiqueta de sensibilidad aplicada.
+
+Ideas de gráficosPágina ejecutiva: cuatro cifras arriba, un mapa o un ranking en el centro y la evolución debajo. Ejemplo: ventas, pedidos, importe medio y número de tiendas arriba, el ranking de tiendas en el centro y la línea mensual debajo.Página operativa: volúmenes y franjas horarias, sin cifras de dinero. Ejemplo: unidades vendidas por franja del día y por tamaño, para planificar el personal.Un cuadro de texto con los hallazgos, junto al gráfico que los respalda. Ejemplo: «Tres tiendas concentran la mitad de las ventas», junto al gráfico de barras por tienda.
+
+
+
+## Lo que me llevo
+
+Tres ideas que ordenan todo lo anterior:
+
+- **Un dashboard empieza por una decisión,** no por un gráfico: una pregunta, un indicador, una audiencia y la decisión que debe poder tomar.
+- **Gran parte del trabajo está antes y por debajo.** Preparar los datos, comprobarlos con una cifra de control y montar un modelo que filtre bien es lo que hace que luego las cifras sean fiables.
+- **Quien mira no es quien diseña.** Por eso el título cuenta el mensaje, el color dirige la mirada y la seguridad decide qué ve cada persona.
+
+Para llevar el mensaje un paso más allá, tienes la serie sobre [cómo contar una historia con datos](../contar-historia-con-datos-1-contexto-y-grafico/), que profundiza en el gráfico según la pregunta, el color y los títulos con mensaje.
+
+Guía elaborada a partir de las clases de Silvia Rodenas Vaquero sobre visualización de datos con Power BI. Los dibujos de ejemplo usan datos inventados y los nombres de tablas y medidas son genéricos.
+
 ### Cómo contar una historia con datos (1/3): contexto y gráfico
 URL: https://isabelamrein.com/es/blog/contar-historia-con-datos-1-contexto-y-grafico/
 Resumen: Primera parte de una guía en tres para empezar con el data storytelling: por qué funcionan las historias, el contexto (audiencia, objetivo, datos y la Gran Idea) y cómo elegir el gráfico que responde a tu pregunta.
@@ -1099,6 +1341,248 @@ This project collects what I learn in my master's in Data Science and generative
 - **In my own words.** Classes and slides are my starting point, but every entry is written in my own words, with examples I build myself.
 - **With small projects.** If I can't build something small with an idea, I probably haven't understood it yet. Some live on their own page, like the [recycling classifier](https://isabelamrein.com/en/projects/recycling-classifier/).
 - **With mistakes in plain sight.** What goes wrong usually teaches more than what goes right.
+
+### How to build a dashboard in Power BI, step by step
+URL: https://isabelamrein.com/en/blog/power-bi-dashboard-step-by-step/
+Resumen: A five-step guide to building a Power BI dashboard: deciding what will be decided, connecting, preparing, modelling, visualizing and sharing securely, with drawings and chart examples at every step.
+
+A dashboard starts long before the first chart and ends long after. This guide covers, step by step, what to keep in mind when building one in Power BI: what to decide before opening the tool, how to bring in and clean the data, how to organise it, how to draw it and how to share it securely. After each explanation there are some chart ideas, with an example drawing, to put it into practice.
+
+## A dashboard is built in five steps
+
+Everything starts from the business intelligence chain: a question, some data, information and a decision. You start from the need, not from the chart. And that chain is walked in five steps.
+
+
+
+## Before you start: the decision
+
+Before opening Power BI you need to know what will be decided with it. Write down four things:
+
+1. **The question:** what do I need to know?
+2. **The indicator:** which figure measures it?
+3. **The audience:** who will look at it, and how much time do they have?
+4. **The decision:** what will the viewer do differently?
+
+This also defines what you build, because not every report is a dashboard.
+
+·Analysis reportDecision dashboard
+GoalExplore and understand why something happensMonitor and act quickly
+LengthSeveral pages with detailOne screen with the essentials
+ReadingMinutes, unhurriedSeconds, at a glance
+
+- A dashboard for management asks "are we doing well?" and needs a few figures and a trend.
+- One for operations asks "what do I adjust tomorrow?" and needs time slots, teams and alerts.
+- One for analysis asks "why did it happen?" and needs detail, filters and matrices.
+
+Chart ideasCard with the key figure, accompanied by its change against the previous period. Example: this month's sales in large type, with "+8% vs last month" underneath.Trend line, to tell whether "we are doing well". Example: sales for each month of the last year, with the current month highlighted.Sorted bars with the categories that weigh the most, to know where to act. Example: sales by product family, from highest to lowest.
+
+
+
+## Step 1: connect
+
+Here you choose the source and bring the data in. Power BI has more than a hundred connectors: files (Excel, CSV, JSON, PDF), databases, online services and Microsoft Fabric sources.
+
+What to keep in mind:
+
+- **Import or query live.** Importing copies the data into the report: it is fast, but it is a snapshot and you must refresh to see changes. DirectQuery keeps no copy and queries the source on every interaction: it depends on the source's speed and not every source supports it.
+- **Connecting is not refreshing.** If the source changes, the report keeps showing the previous version until it is refreshed. In Power BI Service you can schedule it.
+- **A stable source.** An address that points to a version that changes, or a column renamed in the source, can break the report.
+- **Know the data before using it.** What each row represents (a sale, a full order, a visit), what type each column is and which ones must not be summed, such as a code.
+- **Note what you will not be able to conclude.** Without costs there are no profits, and without data on people there is no customer profile.
+
+Chart ideasIt is not yet about deciding, but about checking that everything arrived.A card with the row count, to compare it with the source. Example: "12,480 rows loaded", against the 12,480 in the original file.A card with the total of the main figure. Example: total sales, to compare with the one the source system gives.
+
+
+
+## Step 2: prepare
+
+Preparing is the report's kitchen: you extract the data from the source without touching it, transform it and load it into the model. In Power BI that is Power Query, and each step is saved as a recipe that repeats when new data arrives.
+
+What to keep in mind:
+
+- **Clean what makes a mess.** Empty rows, extra spaces, different capitalisation, typos, wrong data types and errors.
+- **Order matters.** If you remove duplicates before unifying the text, some are missed, because "Madrid" and "madrid " look like different values. Clean the text first and remove duplicates afterwards.
+- **Set the types properly.** A number stored as text cannot be summed, and a date read as text cannot be grouped by month.
+- **Make a control figure.** Before designing, compare a total with a value you already know. If it does not match, something is wrong before the dashboard.
+- **Decide how you aggregate.** The same field gives different results if you sum, average or count it, and the winning item can change. Decide which question you are answering before choosing how to aggregate.
+
+The most common symptoms and their cause:
+
+SymptomLikely causeWhat to check
+The sum does not workThe number is stored as textThe column type
+Two almost identical itemsExtra spaces or different capitalisation in the nameTrim and clean the text
+Figures come out too highDuplicate rows or a badly defined relationshipRemove duplicates and compare with the control figure
+Dates do not group by monthThe date was read as text or with another regional formatThe Date type and the regional settings
+The total matches but the chart misleadsWrong aggregation, for example sum instead of averageThe field and its aggregation
+The conclusion is too strongIt says more than the data allowsWhat can and cannot be concluded
+
+Chart ideasControl cards: the row count and the total, compared with the source. Example: two cards, "Rows" and "Total sales", with the figures you already know.Columns by category: if a category is written in two ways, it shows immediately. Example: one column for "Madrid" and another for "madrid ", when they should be one.Table of distinct values, to spot typos and duplicates. Example: the list of cities that appear in the data, with their count: if 12 show up and you expected 8, it needs cleaning.
+
+
+
+## Step 3: model
+
+Modelling is deciding how the data is organised and what is calculated with it. First, the structure.
+
+### One table or several
+
+A flat table is enough for a one-off analysis. The problem is that descriptive data repeats on every row, and if it changes you have to fix it in many places. The practical rule: if you see the same data repeated over and over, split it into another table.
+
+Tables are joined with **keys,** a code that identifies each row the way an ID number identifies each person: two people can share a name, but never the same number. A relationship joins two tables through a pair of keys, and both columns must have the same data type.
+
+The usual result is a **star schema.**
+
+
+
+- **Facts** store what happens and gets summed: one row per sale, order or visit. They have many rows, numbers and keys.
+- **Dimensions** describe the facts: what, who, where and when. They have few rows and text to filter and group by.
+
+The rule that explains almost everything: the filter travels from the one side, the dimension, towards the many side, the facts. That is why filtering by a product changes the sales, and not the other way round. Prefer one-to-many relationships with the filter in a single direction. Many-to-many and both-direction ones are avoided unless there is a concrete reason, because they create ambiguity and slow things down.
+
+There are two special tables. Your own Calendar table, with every day, no gaps, marked as a date table. And, if you are going to protect data by person, a users table, with no relationships to the rest.
+
+ShortcutIf a figure does not respond to a filter, check the relationship first and the formula second.
+
+Chart ideasA test table or matrix, with a dimension in the rows and the measure in the values: the total must match the control figure. Example: sales by store in the rows and, below, a total that matches the total card.A card that changes when you pick a value in a slicer, to check that the filter travels. Example: pick a product in the slicer and see the total sales drop.
+
+
+
+### Calculating with measures
+
+DAX is Power BI's formula language. It looks like Excel's, but it points at whole columns rather than cells, so when more rows arrive they are included automatically. You use it to create three things: a column, a measure or a table. The first decision is whether to calculate row by row or over whatever is filtered.
+
+·Calculated columnMeasure
+CalculatedOn data load, row by rowWhen the report is used, with the active filter
+StoredTakes up space in the tableOnly the formula is stored
+Used forAxes, filters and slicersValues in cards, matrices and charts
+
+ShortcutIf you are going to sum or count it, it is a measure. If you are going to group or filter by it, it is a column.
+
+An example of what it is for: calculating the average amount per transaction from two simple measures.
+
+Total = SUM(Sales[Amount])
+Transactions = DISTINCTCOUNT(Sales[OrderId])
+Average per transaction = DIVIDE([Total], [Transactions])
+
+The same approach gives other common measures: shares, rankings, colour rules or comparisons with the previous year (the latter need a calendar table).
+
+TipAI can help you write the formulas: tell it what you want to calculate and ask for the measure. Then check the result against a figure you already know.
+
+Chart ideasCard with change: the total and its change against the previous period. Example: "Sales: €1.2M (+8%)", with the 8% in green if it rises and red if it falls.Line with the year-to-date total, to see the pace. Example: how sales add up month by month since January, to see whether the target will be reached.Columns by month coloured with the colour measure: red, green or grey according to the rule. Example: each month green if it rises by more than 5%, red if it falls by more than 5% and grey in between.Matrix with share and rank for each item, to compare at a glance. Example: one row per salesperson, with their percentage of the total and their position in the ranking.
+
+
+
+## Step 4: visualize
+
+Here you choose the visuals and drop the fields onto the canvas. It is the most visible step, but it only works if the previous ones are done well.
+
+### Choose the chart according to the question
+
+The question decides the chart, not the other way round. Start from what you want the viewer to see and look for the chart that answers it. The same data can be told in more than one way: try two and keep the one that makes the message obvious.
+
+
+
+And three traps to avoid:
+
+- **Pie charts with many slices, or in 3D.** Angles get distorted and thin slices cannot be compared. Better sorted bars, from highest to lowest and with the small ones grouped.
+- **Dual axis.** When you change an axis scale, the crossing of the lines moves even though the data has not changed. Better two charts, one above the other, sharing the same time axis.
+- **Truncated axes on bars.** In a bar chart the axis must start at zero, because length is what is compared. In a line chart it is not always needed: if starting at zero hides the variation, start at a sensible value.
+
+One more precaution: avoid filling the page with cards that have no context.
+
+### Design the page
+
+With the chart chosen, you still have to decide where each thing goes and how it looks.
+
+
+
+- **Visual hierarchy:** the important things top left, one idea per page, 5 to 7 elements and filters always in the same place.
+- **Colour with purpose:** grey for context and a single accent; one colour, one meaning, and never just red and green.
+- **Less ink:** drop gridlines, borders and unnecessary legends, and round the figures ("12.4K" instead of "12,384.27").
+- **Titles that state the message:** "Sales double between January and June" says more than "Sales by month"; check that it is true.
+
+TipTo test the hierarchy, squint at the page: what you can still see is what you have highlighted.
+
+Chart ideasA large key figure top left, with two supporting cards beside it. Example: this month's sales in large type and, next to it, the number of orders and the average amount.A main chart in the centre and a smaller supporting one. Example: monthly sales trend as the main chart and, beside it, sales by category.One accent on the element carrying the message, a bar or a point on the line, with the rest in grey. Example: in a bar chart by region, the region that falls the most in one colour and the others in grey.A detail table at the end, for whoever wants to check. Example: a table with each product's sales, below the charts.
+
+
+
+### Add interaction with purpose
+
+Each interaction must answer a question from whoever reads the report, not show off.
+
+InteractionWhat it is forWatch out for
+SlicerChange the context of the whole pageMore than three confuse
+Cross-highlightingSee how visuals relateUnexpected effects: controlled in edit interactions
+Drill downGo from summary to detailNeeds a well-defined hierarchy
+Page tooltipGive context without taking spaceOnly visible on hover: the main message always stays in view
+Drill-throughRight-click to reach an already filtered detail pageIt is a hidden page: let people know it exists
+Bookmarks and buttonsSwitch views in the same spaceCostly to maintain
+Field parameterLet the reader choose which measure to see, with a dynamic title that tells itFew measures with clear names
+
+Two more rules. The first: if the reader must be able to change a filter, use a slicer; if it is a fixed condition, put it in the filter pane. Slicers can be synced across pages. The second: more detail is not always better, because a level with dozens of rows cannot be read at a glance.
+
+Chart ideasBars with drill down: from category to product with one click. Example: bars of sales by category; click one and its products appear.Expandable matrix: from group to item, with colour by a rule. Example: countries that open into cities, with growth in green or red.Bubble map with a tooltip card: hovering shows a summary of four figures. Example: a map with one bubble per store; hover over one and you see its sales, average amount, rank and growth.Decomposition tree, to explore where a figure comes from, level by level. Example: from total sales to category and from category to product.Smart narrative: an automatic text that summarises the page and recalculates with the filters. Review it before showing it. Example: "Sales grew 8% compared with last month, and the category contributing most is…".
+
+
+
+## Step 5: analyze and share
+
+A dashboard that cannot be read, or that nobody trusts, does not get used. This last step has three parts.
+
+### Write down the findings
+
+Turn the figures into a few findings, each with its data point and its action: where the business is concentrated, who is growing and who is falling, where the difference lies.
+
+If different departments use the report, one page per audience helps: the executive one with the key figures and the operational one, for example, without any money figures.
+
+### Protect what not everyone should see
+
+Each person must see only what concerns them, even if the report is the same. And hiding a visual is not security: the data is still there and can be shown again.
+
+Row-level security is defined in the model with roles. A role has a name, a table and a condition that decides which rows pass, and the filter travels through the relationships down to the facts. There are two ways to do it:
+
+- **Static roles,** one per group. Easy to understand, but each person is assigned by hand and has to be moved if they change group.
+- **A single dynamic role,** which reads the email of whoever opens the report and looks it up in the users table. Adding someone means adding a row.
+
+Two measures also let the same page show different things. One returns the profile of whoever opens the report, looking it up in the users table. The other equals 1 only for the profile that may see the detail, and a filter on it makes that visual appear only for that person.
+
+To distribute the report there are three mechanisms that are worth not confusing.
+
+MechanismWhat it decidesWhere it is configured
+App audienceWhich reports each group seesIn Power BI Service, inside the app
+Row-level security roleWhich rows are seen within a reportIn the model, and assigned in Service
+Workspace accessAll the content, nothing hiddenIn the workspace, with a member role
+
+A practical warning: whoever can edit the workspace sees all the data, so always test roles with an account that only has read permission.
+
+### Review before sharing
+
+A good test is the five-second one: show the dashboard for five seconds and ask what message people take away. Usually almost nobody remembers one, because the report has data but says nothing. Then, a checklist in three blocks.
+
+MessageVisualReliability
+Is it clear in 5 seconds?Is the chart right for the question?Do the control figures match?
+Is there a question and an audience?Is there one accent and the rest in grey?Are the source and the refresh date visible?
+Does each title say something?Do the bars start at zero?Is it understandable without relying on colour?
+Is the important thing seen first?Is there any noise to remove?Do the interactions work?
+
+Accessibility counts too: high contrast, readable type, alt text on the key visuals and a logical tab order. And reliability: the calculation criteria explained and, where relevant, the sensitivity label applied.
+
+Chart ideasExecutive page: four figures on top, a map or a ranking in the middle and the trend below. Example: sales, orders, average amount and number of stores on top, the store ranking in the middle and the monthly line below.Operational page: volumes and time slots, without money figures. Example: units sold by time of day and by size, to plan staffing.A text box with the findings, next to the chart that backs them up. Example: "Three stores account for half of sales", next to the bar chart by store.
+
+
+
+## What I take away
+
+Three ideas that put everything above in order:
+
+- **A dashboard starts from a decision,** not from a chart: a question, an indicator, an audience and the decision it must allow.
+- **Much of the work lies before and underneath.** Preparing the data, checking it against a control figure and building a model that filters properly is what makes the figures reliable later.
+- **The viewer is not the designer.** That is why the title tells the message, colour guides the eye and security decides what each person sees.
+
+To take the message one step further, there is the series on [how to tell a story with data](../data-storytelling-1-context-and-chart/), which goes deeper into choosing the chart by question, colour and titles with a message.
+
+Guide written from Silvia Rodenas Vaquero's classes on data visualization with Power BI. The example drawings use made-up data and the table and measure names are generic.
 
 ### How to tell a story with data (1/3): context and chart
 URL: https://isabelamrein.com/en/blog/data-storytelling-1-context-and-chart/
