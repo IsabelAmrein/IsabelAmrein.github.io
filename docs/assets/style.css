@@ -583,8 +583,11 @@ body{letter-spacing:.005em;word-spacing:.02em}
 @media (max-width:700px){
   .diagram{overflow-x:auto;-webkit-overflow-scrolling:touch}
   .diagram svg{min-width:560px}
+  .diagram.wide svg{min-width:760px}
   .diagram.is-scroll .scroll-hint{display:block}
 }
 @media (max-width:380px){.nav{font-size:.78rem}.nav a.nav-cta{padding-inline:.55rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.site-head,.site-foot,.copy,.post-foot,.tabbar,.to-edge{display:none}body{background:#fff;color:#000}.anim .reveal,.anim .steps>*{opacity:1;transform:none;animation:none}}
+
+.module{margin-top:2.6rem}.module:first-of-type{margin-top:1.4rem}.module h3{margin:.1rem 0 .3rem}.module .lede{margin:0 0 1rem;color:var(--muted,inherit)}.module .kicker{margin:0}

@@ -51,6 +51,542 @@ Este proyecto reúne lo que aprendo en mi máster en Data Science e IA generativ
 - **Con proyectos pequeños.** Si no puedo hacer algo pequeño con una idea, probablemente aún no la he entendido. Algunos viven en su propia página, como el [clasificador de reciclaje](https://isabelamrein.com/es/proyectos/clasificador-reciclaje/).
 - **Con los errores a la vista.** Lo que sale mal suele enseñar más que lo que sale bien.
 
+### Cómo contar una historia con datos (1/3): contexto y gráfico
+URL: https://isabelamrein.com/es/blog/contar-historia-con-datos-1-contexto-y-grafico/
+Resumen: Primera parte de una guía en tres para empezar con el data storytelling: por qué funcionan las historias, el contexto (audiencia, objetivo, datos y la Gran Idea) y cómo elegir el gráfico que responde a tu pregunta.
+
+Un buen análisis no sirve de mucho si nadie actúa sobre él, y contar los datos como una historia ayuda a que algo se mueva. Esta guía, en tres partes, recorre los seis pasos del método de Cole Nussbaumer Knaflic con ejemplos y dibujos pensados para quien empieza.
+
+En esta primera parte: por qué funcionan las historias, a quién le hablas y qué quieres que haga, y cómo elegir el gráfico que responde a tu pregunta.
+
+## Por qué contar los datos como una historia
+
+Un buen análisis no sirve de mucho si nadie actúa sobre él. El psicólogo Gary Klein define un insight como el descubrimiento de un nuevo patrón, un cambio inesperado en cómo entendemos las cosas. Sin acción, un insight es solo un dato interesante con valor potencial.
+
+Contarlo como una historia ayuda a que se mueva algo. En un experimento del profesor Chip Heath, con presentaciones de un minuto sobre crimen, solo el 5 % de la audiencia recordaba una estadística, mientras que el 63 % recordaba las historias.
+
+
+
+En dos versiones de un mismo mensaje de recaudación, hablar de una niña de siete años, Rokia, duplicó la donación media: 2,38 $ frente a 1,14 $ cuando se hablaba de millones de afectados.
+
+
+
+A eso se le llama *data storytelling*: comunicar el resultado de un análisis en términos simples, con técnicas visuales y narrativas, para influir en una decisión o en una acción. Brent Dykes lo resume en tres ingredientes que, combinados de dos en dos, hacen cosas distintas:
+
+- **Datos y narrativa** explican.
+- **Datos y elementos visuales** iluminan.
+- **Narrativa y elementos visuales** conectan con la audiencia.
+- **Los tres juntos** provocan el cambio.
+
+Para llegar ahí, el método tiene seis pasos, de Cole Nussbaumer Knaflic.
+
+
+
+Esta primera parte cubre los dos primeros: entender el contexto y elegir el gráfico. El primero fija para quién y para qué se construyen los otros cinco.
+
+## Paso 1: entender el contexto
+
+Antes de abrir ninguna herramienta de gráficos hay que saber a quién le hablas, qué quieres que haga y con qué pruebas. Y todo ello bajo una regla: persuadir no es manipular.
+
+En concreto, antes de construir una data story conviene responder tres preguntas:
+
+- ¿Quién es tu audiencia, qué sabe y qué le importa?
+- ¿Cuál es tu objetivo: qué quieres que comprendan y en qué decisión o acción quieres influir?
+- ¿Cómo respaldan los datos disponibles tu mensaje?
+
+### La audiencia: quién es y qué le importa
+
+La primera pregunta es quién va a escuchar o leer, qué sabe ya y qué es importante para esa persona. Cuanto mejor la conozcas, menos tendrás que adivinar qué explicar y qué dejar fuera.
+
+También importa si te conocen y qué relación hay. Si no es así, la historia tiene que justificar por qué merece su atención antes de pedirle nada.
+
+Hay una razón más para pensar en la audiencia: oímos estadísticas, pero sentimos las historias. Un insight apoyado solo en cifras rara vez convence a una audiencia escéptica. Una buena historia capta mejor la atención y ayuda a recordar, siempre que sea relevante para el tema.
+
+Un truco de la hoja de trabajo de la Gran Idea, que verás más abajo: si tuvieras que reducir la audiencia a una sola persona, ¿quién sería?
+
+### El objetivo: qué quieres que pase después
+
+La segunda pregunta es para qué cuentas la historia: qué quieres que comprendan y en qué decisión o acción quieres influir. Un informe que solo informa se queda en datos interesantes.
+
+Si hablas a grupos muy distintos, es difícil acertar el tiro con un solo mensaje. La solución es dividir y vencer: una historia para cada grupo, con su propio objetivo.
+
+### Los datos: ¿respaldan de verdad tu mensaje?
+
+La tercera pregunta pone límite a las dos anteriores: los datos tienen que sostener lo que cuentas. De ahí salen cuatro reglas:
+
+- Selecciona las evidencias que respaldan tus conclusiones.
+- Visualiza los datos para que la evidencia sea clara y comprensible.
+- No ignores los datos que contradicen tu argumento.
+- Si la evidencia no respalda tu conclusión, reconsidera la historia que estás contando.
+
+Aquí está la diferencia entre persuadir y manipular. Persuadir es mostrar la evidencia con claridad, incluida la que no te favorece. Manipular es esconderla.
+
+### El formato: contar en directo o por escrito
+
+El formato condiciona cómo se diseña la historia, y por eso se decide pronto. Una presentación en directo y un documento escrito piden cosas casi opuestas.
+
+AspectoPresentación en directoDocumento escrito
+Control sobre la audiencia y la narrativaMayorMenor: no controlas cómo se consume el contenido
+Nivel de detalle explicativoMenorMayor
+Quién da las explicacionesEl presentadorEl propio contenido
+
+En un documento escrito no estás para aclarar dudas, así que el contenido debe ser comprensible por sí mismo. En directo puedes apoyarte en la voz y en el ritmo, y el gráfico puede ser más sencillo.
+
+### ¿Cuándo merece la pena una data story?
+
+No todos los análisis necesitan una historia. Según Brent Dykes, tiene sentido cuando el insight tiene un potencial alto y además es difícil: incómodo, disruptivo, inesperado, complejo, arriesgado, costoso o contraintuitivo.
+
+Si el insight es esperado, simple o intuitivo, la audiencia lo acepta sin ayuda y una historia sobra. Si tiene poco potencial, tampoco compensa el esfuerzo de contarla.
+
+
+
+### Dos herramientas para acotar el contexto
+
+Hay dos ejercicios que obligan a concretar. Los dos buscan responder al «¿y qué?».
+
+- **Tu historia en 3 minutos:** concretar y redactar lo esencial de la historia, el «¿y qué?».
+- **La Gran Idea:** ese «¿y qué?» resumido en una sola frase.
+
+Para que valga como Gran Idea, la frase debe cumplir tres condiciones: articular tu punto de vista único, transmitir lo que está en juego y ser una oración completa.
+
+Se trabaja con una hoja que hace las preguntas en orden: quién es tu audiencia (y, si fuera una sola persona, quién), qué le importa, qué acción necesita tomar, y qué está en juego, tanto los beneficios si actúa como los riesgos si no lo hace. La frase sale al final.
+
+Un ejemplo, a partir del que se trabajó en clase. Un equipo de BI y reporting de una compañía elabora informes de redes sociales, cada persona con una herramienta distinta, y la calidad y los tiempos varían mucho según quién los haga.
+
+Pregunta de la hojaRespuesta del ejemplo
+AudienciaLas áreas de BI, reporting y analítica, y la dirección de tecnología
+Si fuera una sola personaQuien lidera el equipo de BI y reporting
+Qué le importaAprovechar mejor los datos, generar insights que aporten valor real y la satisfacción de sus clientes internos
+Qué acción necesita tomarReconocer que hoy no hay una herramienta óptima para analizar redes sociales y aprobar el presupuesto para adquirirla
+Beneficios si actúaCalidad homogénea en los informes, tiempo liberado de perfiles muy cualificados para proyectos más complejos y un equipo más satisfecho
+Riesgos si no actúaMala imagen del equipo por informes irregulares, insights pobres que acaben en malos resultados de campañas y más dificultad para alcanzar los objetivos
+
+Y la Gran Idea resultante, en una sola frase: «Invirtamos en una herramienta especializada de análisis de redes sociales para mejorar los tiempos de respuesta y la calidad de los insights que reporting entrega a Social Media, y así optimizar sus inversiones».
+
+Fíjate en que la frase tiene un punto de vista (hay que invertir), dice qué está en juego (tiempos, calidad e inversión) y se entiende sin contexto.
+
+### Storyboard: pensar antes de abrir el ordenador
+
+Con el contexto claro, el último paso del contexto es planificar la estructura de la historia. Se llama *storyboarding* y es un proceso de tres etapas:
+
+1.  **Brainstorm:** volcar todas las ideas, sin filtrar.
+2.  **Editar las ideas:** quedarse con las que cuentan la historia.
+3.  **Obtener feedback para refinar:** enseñarlo a alguien antes de construir nada.
+
+Lo mejor es hacerlo con notas adhesivas, porque los post-it:
+
+- evitan usar el ordenador sin pensar,
+- obligan a articular el contenido de forma concisa,
+- y permiten reorganizar el flujo de la historia con solo moverlos.
+
+## Paso 2: elegir una visualización efectiva
+
+Los mismos datos se pueden contar de formas muy distintas, y no todas ayudan a entender. Un ejemplo clásico es la campaña rusa de Napoleón (1812-1813), que se puede ver como una tabla de datos, como un dashboard con varios gráficos, como el mapa que dibujó Charles Joseph Minard en 1869, como su rediseño por Joel Katz o como un resumen ejecutivo: de los que partieron, murió el 98 % y sobrevivió el 2 %.
+
+Del mapa de Minard se dice que puede ser el mejor gráfico estadístico jamás creado. Un solo dibujo recoge el recorrido del ejército, cuántos soldados quedaban en cada tramo y la temperatura.
+
+
+
+En el esquema, la banda de ida se va estrechando y la de vuelta casi desaparece. Así se ve de un vistazo lo que una cifra sola («murió el 98 %») no enseña: en qué tramos se fueron perdiendo los soldados.
+
+Elegir bien el gráfico es el segundo paso, y empieza por preguntarse qué quieres que vea la audiencia.
+
+### Siete familias de gráficos
+
+Para elegir ayuda pensar en familias, porque cada una responde a una pregunta distinta. Hay siete grandes categorías de gráficos para uso profesional.
+
+FamiliaQué muestra
+ComparaciónSimilitudes y diferencias entre elementos o categorías
+TendenciaEl comportamiento o el rendimiento a lo largo del tiempo
+ComposiciónLos tamaños relativos de las partes de un todo
+RelaciónLa relación entre variables, para identificar valores atípicos, correlaciones y agrupaciones
+DistribuciónCon qué frecuencia se reparten los valores en un rango, su dispersión y su forma
+EspacialDatos sobre mapas, para revelar patrones, comportamientos y valores atípicos
+FlujoEl paso de un conjunto de valores a otro a través de nodos, conexiones o etapas
+
+
+
+### La pregunta decide el gráfico
+
+No hay una única opción correcta al elegir un gráfico. El gráfico «correcto» depende de la pregunta, no solo de los datos.
+
+Con la misma tabla de ventas mensuales por producto, de enero a abril, se pueden hacer tres preguntas distintas, y cada una pide su gráfico.
+
+PreguntaQué se dibujaFamilia
+¿Qué categoría vende más?Ventas totales por productoComparación
+¿Cómo evolucionan las ventas cada mes?Ventas mensuales por productoTendencia
+¿Qué proporción representa cada categoría?Composición de las ventas totalesComposición
+
+### Los ejes: barras desde cero, líneas con criterio
+
+Suenan a reglas, pero tienen matices. «Los gráficos deben tener una línea de base cero» es falso, aunque con una excepción importante.
+
+- **En un gráfico de barras, el eje debe empezar siempre en 0.** Lo que se compara es la longitud de cada barra, y si el eje se corta, las diferencias se exageran.
+- **En un gráfico de líneas no siempre hace falta.** Si empezar en cero dificulta la interpretación, conviene iniciar el eje en un valor lógico.
+
+Un ejemplo con datos inventados: el porcentaje de visitantes que compra cada día de una semana, entre el 3,1 % y el 3,4 %. Con el eje desde 0 la línea parece plana; con el eje entre el 3,0 % y el 3,5 % se ve cómo se mueve cada día.
+
+Si hacen falta las dos cosas, existen los gráficos con recuadro de detalle (*inset charts*): el gráfico completo y una ampliación del tramo que interesa.
+
+
+
+### Familiaridad frente a novedad
+
+Un gráfico familiar se entiende sin explicación; uno novedoso puede contar mejor lo mismo, pero hay que enseñar a leerlo. Se vieron tres alternativas a las barras.
+
+En lugar de…Prueba…Cómo es
+BarrasLollipop o puntosUn punto al final de una línea, en lugar de una barra
+Barras agrupadasMancuernas (dumbbell)Un punto por periodo, unidos por una línea
+Barras agrupadasPendientes (slope)Una línea por elemento entre dos momentos
+
+
+
+Y cuatro gráficos más que conviene conocer:
+
+
+
+### Gráficos circulares: casi siempre hay una opción mejor
+
+Los gráficos circulares son populares, pero casi siempre hay una opción mejor. Esta es la cuenta:
+
+A favorEn contra
+Muestra de un vistazo la relación entre las partes y el total (100 %)Cuesta comparar sectores de tamaño parecido; con barras se ve de inmediato
+Funciona con pocas categorías y grandes diferencias entre ellasEs mala opción para tendencias, en porcentajes o en valores absolutos: mejor líneas o barras apiladas
+Vale cuando la comparación exacta no importa y se trata de un solo momentoSe estropea con 3D, con decenas de sectores o con porcentajes que no suman 100
+
+### Un ejercicio: la encuesta antes y después
+
+Una encuesta a 1.250 clientes que valoraron un catálogo de móviles antes y después de ampliarlo, cada uno entre muy mala, mala, indiferente, buena y muy buena. El primer análisis fueron dos gráficos circulares, uno por momento, y costaba ver qué había cambiado.
+
+La mejora pasó por cuatro versiones:
+
+1.  **Barras agrupadas,** con antes y después para cada opinión. Ya se compara, pero son diez barras.
+2.  **Barras apiladas al 100 %.** Solo dos barras, y de un vistazo se ve cómo crece la parte positiva.
+3.  **Gráfico de pendientes,** una línea por opinión, con el mensaje escrito en el propio gráfico.
+4.  **Sin gráfico:** una frase y una cifra grande. «Después de la ampliación, el 68 % de los clientes valoró positivamente el catálogo, frente al 44 % antes».
+
+El insight es que la opinión pasó de la indiferencia a lo positivo. Antes, la mayoría (40 %) tenía una opinión solo indiferente; después, más clientes la tenían buena (30 %) o muy buena (38 %). El título del gráfico dice lo mismo: «La ampliación del catálogo ha sido un éxito».
+
+
+
+El gráfico de pendientes deja ver a la vez lo que cae, la indiferencia, y lo que sube, lo positivo.
+
+En la [segunda parte](../contar-historia-con-datos-2-ruido-y-atencion/) toca quitar lo que sobra del gráfico y llevar la mirada a lo que importa.
+
+### Cómo contar una historia con datos (2/3): ruido y atención
+URL: https://isabelamrein.com/es/blog/contar-historia-con-datos-2-ruido-y-atencion/
+Resumen: Segunda parte de la guía de data storytelling: cómo eliminar el ruido y la carga cognitiva de un gráfico y cómo dirigir la atención con atributos preatentivos y color, con ejercicios visuales.
+
+Esta es la segunda parte de una guía en tres sobre cómo contar una historia con datos. En la [primera](../contar-historia-con-datos-1-contexto-y-grafico/) vimos para quién se cuenta y cómo elegir el gráfico. Ahora toca lo que más cuesta: quitar lo que sobra y dirigir la mirada de la audiencia.
+
+
+
+## Paso 3: eliminar ruido
+
+Ruido es todo aquello que dificulta la comprensión o añade carga cognitiva, lo que también se llama *chartjunk*.
+
+Se reconoce de varias formas:
+
+- Elementos visuales que ocupan espacio, distraen y no aportan información.
+- Falta de orden visual.
+- Uso no estratégico del contraste.
+
+Y se combate con tres hábitos de orden:
+
+- Potenciar el espacio en blanco.
+- Alinear horizontal y verticalmente.
+- Evitar las diagonales.
+
+### La carga cognitiva: tres tipos, tres tácticas
+
+La carga cognitiva es el esfuerzo mental que se necesita para aprender información nueva. La pregunta es qué hacer con la de nuestras comunicaciones con datos: ¿maximizarla, minimizarla o gestionarla? Depende de qué tipo de carga sea.
+
+
+
+### Los datos también hacen ruido
+
+A menudo tenemos más datos de los necesarios para contar una historia, y solemos sobrestimar entre 2 y 4 veces la información que hace falta para tomar una decisión o contar una data story. Conviene no abrumar a la audiencia con todos los resultados del análisis exploratorio.
+
+### Un ejercicio: un gráfico, antes y después
+
+El año pasado, dos personas de un equipo de BI y reporting se fueron y no se sustituyeron. Un estudiante en prácticas hizo en Excel un gráfico de líneas con las solicitudes recibidas y las procesadas cada mes, para mostrar el impacto en la productividad. ¿Qué habría que eliminar o cambiar?
+
+La mejora se hizo paso a paso, quitando un elemento cada vez:
+
+1.  **Quitar el borde del gráfico y la cuadrícula.**
+2.  **Quitar los marcadores** de cada punto.
+3.  **Limpiar los ejes:** meses abreviados y sin decimales (300 en lugar de 300,00).
+4.  **Etiquetar las líneas directamente** (recibidas, procesadas) y quitar la leyenda.
+5.  **Dar a cada etiqueta el color de su línea.**
+
+
+
+El resultado es el mismo gráfico con mucho menos que mirar. Y deja el terreno preparado para el paso siguiente, que es dirigir la atención hacia lo que importa.
+
+## Paso 4: enfocar la atención
+
+Vemos con el cerebro, no solo con los ojos. La percepción visual es selectiva, y la atención y la memoria de trabajo son limitadas. Cuanta más información llega a la vez, mayor es la carga cognitiva, y cuando varios elementos compiten entre sí cuesta identificar lo que de verdad importa.
+
+Por eso un data story eficaz dirige la atención de la audiencia: usa el contraste visual y la jerarquía para destacar los hallazgos clave y presenta la información de forma progresiva.
+
+### Los atributos preatentivos
+
+Hay rasgos visuales que el cerebro procesa sin intervención consciente, en menos de 500 milisegundos. Son los atributos preatentivos, y son la herramienta para dirigir la mirada. Se agrupan en cuatro familias.
+
+
+
+- **Color:** el tono y la intensidad.
+- **Forma:** longitud, anchura, orientación, curvatura, tamaño, figura, marcas y cercado.
+- **Movimiento:** lo que se mueve atrae la mirada.
+- **Posición:** el agrupamiento espacial y la posición en el plano.
+
+Un test sencillo lo demuestra. Si te piden contar cuántos cincos hay en una tabla de números en gris, tienes que buscarlos uno a uno. Si los cincos van en negrita y en negro, aparecen al instante.
+
+
+
+### El color: el atributo más estratégico
+
+Usado con moderación, el color es la herramienta más estratégica para captar y dirigir la atención. En visualización de datos se usa de cinco formas.
+
+UsoPara qué sirve
+SecuencialValores ordenados de menos a más, con un solo tono en distinta intensidad
+DivergenteValores que se separan en dos sentidos a partir de un punto medio neutro
+CategóricoCategorías sin orden, cada una con su color
+Para resaltarUn acento sobre el elemento clave, con el resto en gris
+Para alertarUn color de aviso, como el rojo, para lo que necesita atención
+
+Y cuatro buenas prácticas:
+
+- **El mismo color para la misma variable,** en todos los gráficos, para que la audiencia no tenga que reaprender la leyenda.
+- **El gris es el color más importante.** Deja en segundo plano lo que no es el mensaje y hace que un único acento destaque. Con muchas líneas de colores no se ve nada; con todas en gris y una en color, se ve cuál importa.
+- **Colores intuitivos,** los que la audiencia asocia sin pensar: el bosque en verde y el lago en azul.
+- **No usar una paleta secuencial para categorías, ni al revés.** Una escala de azules, de claro a oscuro, sugiere un orden que unos nombres de personas no tienen.
+
+### Una curiosidad: el daltonismo
+
+Algo que aprendimos en el curso y que casi nunca se tiene en cuenta en el día a día: alrededor del 8 % de los hombres y el 0,5 % de las mujeres tienen alguna forma de daltonismo, como la protanopia o la deuteranopia, y las combinaciones más conflictivas son rojo con verde, verde con marrón y azul con púrpura. No hace falta obsesionarse. Solo merece la pena cuando sabes de antemano que alguien de tu audiencia lo tiene; en ese caso, conviene apoyarse también en la forma o en la posición, y no solo en el color.
+
+### Un ejercicio: el gráfico de solicitudes, ahora con foco
+
+Seguimos con el gráfico de solicitudes recibidas y procesadas del paso anterior, ya limpio. La pregunta ahora es cómo llamar la atención para que ayude a justificar nuevas contrataciones. La secuencia fue esta:
+
+1.  **Poner todo en gris,** para quitar la competencia entre las dos líneas.
+2.  **Destacar con un acento** la línea que importa, las procesadas, y dejar las recibidas en gris.
+3.  **Añadir las cifras** de cada punto.
+4.  **Dejar solo las cifras que cuentan,** las de los meses en los que se abre la distancia entre las dos líneas.
+5.  **Sombrear esa diferencia,** que es justo lo que el equipo no está pudiendo atender, y retirar las cifras.
+
+
+
+El resultado enfoca la mirada en la distancia entre lo que llega y lo que se procesa. Falta todavía cuidar el diseño, que es el paso siguiente.
+
+El gráfico ya es limpio y tiene foco. En la [tercera parte](../contar-historia-con-datos-3-diseno-y-narrativa/) lo diseñamos para que se entienda y se acepte, y lo convertimos en una historia con principio, nudo y desenlace.
+
+### Cómo contar una historia con datos (3/3): diseño y relato
+URL: https://isabelamrein.com/es/blog/contar-historia-con-datos-3-diseno-y-narrativa/
+Resumen: Tercera parte de la guía de data storytelling: diseñar para que se entienda y se acepte, y construir el arco narrativo con tensión, un héroe y títulos que dicen qué llevarse. Cierra con una pregunta por paso.
+
+Esta es la tercera y última parte de la guía sobre cómo contar una historia con datos. Partimos de un gráfico limpio y con foco, como el de la [segunda parte](../contar-historia-con-datos-2-ruido-y-atencion/), y lo llevamos hasta el final: diseñarlo para que la audiencia lo acepte y contarlo con una estructura que mantenga el interés.
+
+
+
+## Paso 5: pensar como un diseñador
+
+La forma sigue a la función. La función es lo que queremos que haga la audiencia con los datos; la forma, la mejor manera de visualizarlos para conseguirlo. 
+
+Para acertar con la forma conviene aplicar tres conceptos del diseño tradicional: los ofrecimientos estimulares (*affordances*), la accesibilidad y la estética. Y el objetivo es la **aceptación:** que la audiencia a la que va dirigido el gráfico lo acepte.
+
+### Ofrecimientos estimulares: decir cómo leer el gráfico
+
+Son las pistas que indican a la audiencia cómo interactuar con el gráfico. Destacan lo importante, eliminan distracciones y crean jerarquía de la información.
+
+- **Destacar lo importante:** negrita, cursiva y subrayado; mayúsculas y tipo de letra; tamaño, color e inversión.
+- **Eliminar distracciones:** decidir qué eliminar o qué no destacar, evitar el *chartjunk*, dar solo el contexto justo y cuidar los detalles. Una pregunta que ayuda: «¿cambiaría algo si elimino esto?».
+- **Crear jerarquía:** enviar al fondo los elementos secundarios con un gris claro.
+
+> «La perfección llega no cuando no hay nada más que añadir, sino cuando no queda nada que quitar.» — Saint-Exupéry 
+
+### Accesibilidad: que se entienda sin esfuerzo
+
+Accesibilidad es un diseño utilizable por personas con diversas habilidades técnicas. Una visualización difícil de comprender está mal diseñada, porque no satisface las necesidades de la audiencia.
+
+- **No complicar más de lo debido:** legible, limpio y nítido, con lenguaje sencillo y sin complejidad innecesaria.
+- **El texto es un buen amigo:** sirve para etiquetar, explicar, reforzar, destacar, recomendar y contar una historia. Los gráficos y los ejes necesitan títulos, y la conclusión se dice con claridad.
+
+### Estética: hacerlo bonito
+
+Los diseños más atractivos se perciben como más fáciles de usar y se aceptan con más facilidad, así que merece la pena «hacerlo bonito». Una buena fuente es buscar inspiración e imitar. Tres hábitos ayudan: usar el color con prudencia, prestar atención a la alineación y aprovechar los espacios en blanco.
+
+### Aceptación: que la audiencia lo adopte
+
+Una visualización solo es efectiva si la audiencia a la que va dirigida la acepta. Para conseguirlo ayuda comunicar las ventajas del enfoque nuevo, mostrar juntas las dos versiones, ofrecer varias opciones y pedir opinión, y convencer a miembros destacados de la audiencia.
+
+### Un ejercicio: del gráfico enfocado al informe para la dirección
+
+El gráfico con foco tiene que acompañar ahora un informe para la dirección que pide aprobar dos contrataciones. El diseño pasó por tres cambios:
+
+1.  **Aligerar el gráfico:** los ejes y las referencias en un gris suave, para que las dos líneas sean lo importante.
+2.  **Añadir texto donde hace falta:** un título para el eje vertical y un subtítulo que dice qué se está mostrando.
+3.  **Poner el mensaje en el propio gráfico:** un título que dice lo que se pide (aprobar la contratación de dos personas), una frase de apoyo, una marca vertical en el mes de las bajas, una nota que cuenta qué pasó después y la fuente de los datos al pie.
+
+
+
+Es lo que separa un gráfico que informa de uno que ayuda a decidir.
+
+## Paso 6: contar una historia
+
+El sexto paso es lo que se cuenta y en qué orden. La estructura narrativa son las palabras, habladas o escritas, que cuentan la historia en un orden con sentido y hacen que la gente preste atención.
+
+### Estructuras clásicas, adaptadas a los datos
+
+Las estructuras dramáticas clásicas se pueden adaptar al data storytelling. Brent Dykes cita tres: 
+
+- La tragedia de Aristóteles (comienzo, mitad y final)
+- La pirámide de Freytag (exposición, incidente, clímax y desenlace) 
+- El viaje del héroe de Campbell (partida, iniciación y regreso).
+
+De ahí sale un arco pensado para los datos.
+
+### El arco narrativo de un data story
+
+El arco tiene cuatro momentos. Entre ellos, la tensión sube hasta el clímax y baja después.
+
+
+
+- **Marco y gancho:** antecedentes de la situación actual y de los personajes, y un gancho que capta la atención.
+- **Insights preparatorios:** datos que ayudan a profundizar en el problema o en la oportunidad.
+- **Momento Aha:** el hallazgo principal o insight central. Es el clímax.
+- **Solución y próximos pasos:** posibles opciones y recomendaciones.
+
+Con cada momento se enriquece el conocimiento de la audiencia y aumenta la probabilidad de que actúe.
+
+### Cómo construir el arco, paso a paso
+
+El arco se construye empezando por el final. Son cuatro pasos.
+
+1.  **Identificar el insight, el momento Aha.** Es el clímax, y empezar por él ayuda a confirmar que el insight merece una historia y a trazar el camino hacia la conclusión. Tiene que pasar la prueba del «¿y qué?», se articula como una Gran Idea y, si tiene valor monetario, se dice con su cifra.
+2.  **Plantear el comienzo, con gancho y marco.** El gancho capta rápido la atención con una observación clave que pique el interés. El marco da el contexto suficiente para que la audiencia se oriente y esté en la misma página. Si el marco no es conciso y directo, hay riesgo de perder el interés antes de llegar al gancho.
+3.  **Seleccionar los insights preparatorios.** Se eligen los *story points* con cuatro preguntas: ¿qué datos establecen un contexto crucial?, ¿podremos responder preguntas con nuestros hallazgos?, ¿cuáles fueron inesperados?, ¿cuáles se pueden eliminar sin dañar la narrativa?
+4.  **Impulsar la acción.** Crear sentido de urgencia, identificar la solución y los próximos pasos, y dar el coste de no decidir para motivar. Conviene dejar tiempo para preguntas, que puede ser fundamental para lograr la aceptación. Y si la audiencia no comparte tu evaluación, la data story habrá dado al menos una perspectiva nueva.
+
+Los *story points* son los *data points* clave para dar cuerpo a la historia. Solo una pequeña parte de los datos del análisis exploratorio se convierte en *story points*, y la mayoría son los hallazgos que más llamaron la atención.
+
+### Un ejemplo: unas ventas que caen
+
+Brent Dykes lo ilustra con una empresa de comercio electrónico. Cada momento del arco responde a una pregunta.
+
+MomentoPregunta que responde
+Marco y gancho¿Cuál es el statu quo? ¿Qué cambió inesperadamente?
+Insight preparatorio 1¿Qué influyó o contribuyó al cambio?
+Insight preparatorio 2¿Qué otros datos de apoyo son necesarios o útiles?
+Momento Aha¿Cuál es el impacto si nada cambia?
+Solución y próximos pasos¿Cuáles son las opciones? ¿Cuál es la mejor acción a tomar?
+
+En el ejemplo, el momento Aha es el impacto de no hacer nada: un 38 % menos en las ventas al cierre del cuarto trimestre. Un hallazgo con valor monetario gana mucho cuando se dice con su cifra.
+
+### La tensión
+
+La tensión es lo que hace que la audiencia quiera seguir escuchando. Se puede añadir con tres tácticas de la teoría «2+2», que consiste en no darle todo hecho a la audiencia y dejar que junte las piezas.
+
+- **¿Qué pasó después?** Mostramos lo que ha pasado y pedimos a la audiencia que prediga lo que sucedió.
+- **Rellene los espacios en blanco.** No revelamos todos los datos y pedimos a la audiencia que los estime.
+- **¿Veis lo mismo que yo?** Presentamos un gráfico sin destacar ni anotar nada y preguntamos qué ve.
+
+
+
+### El héroe
+
+Una historia necesita un protagonista. Humanizar los datos es mostrar las caras detrás de los números: los datos más útiles suelen basarse en comportamientos de personas, y los que generan las máquinas se pueden vincular a humanos.
+
+El héroe es el que importa a la audiencia. En marketing online son los visitantes, para un equipo comercial son los clientes y para recursos humanos son los empleados.
+
+### El data trailer
+
+Con un ejecutivo impaciente que dice «solo dame los números», sirve un *data trailer*: un adelanto breve para suscitar interés y obtener permiso para contar la data story completa. Si responde «cuéntame más», se pasa a los insights preparatorios. Y si la historia es buena, los ejecutivos tienden a querer compartirla con toda la organización.
+
+### La narrativa: cómo se cuenta
+
+El flujo narrativo es el camino por el que llevas a la audiencia, con palabras habladas o escritas. Hay dos formas habituales de recorrerlo:
+
+- **Cronológico:** problema, recopilar datos, analizar datos, conclusión que surge y recomendar una acción.
+- **Empezar por el final:** primero la llamada a la acción y después el argumento 1, el argumento 2…
+
+También cambia según la participación de la audiencia.
+
+AspectoInforme escritoPresentación presencial
+AudienciaEstá sola con el documentoEstá contigo
+El «¿y qué?»Se deja claro con textoSe deja claro con palabras
+RecursosTítulos takeaway en los gráficosImágenes que refuerzan el mensaje
+Repetición—Ayuda a mover la información de la memoria a corto plazo a la de largo plazo
+
+### Un ejercicio: títulos takeaway
+
+Un título *takeaway* dice qué hay que llevarse del gráfico, no de qué trata. En el ejercicio, un departamento de venta telefónica tenía un gráfico con los contratos, las llamadas y la tasa de conversión de cada mes de 2025. Había que escribir un título distinto para cada medida:
+
+- **Contratos:** «El número de contratos conseguidos ha disminuido a lo largo del año».
+- **Llamadas:** «Las llamadas efectuadas en diciembre fueron casi la mitad que en enero».
+- **Tasa de conversión:** «La tasa de conversión ha bajado a niveles preocupantes durante el año».
+
+
+
+Los tres son ciertos, pero cuentan historias distintas, y la pregunta es con cuál quedarse. Depende de lo que se quiera que haga la audiencia: el segundo habla del esfuerzo, y el tercero, de la eficacia.
+
+### Sesgos y falacias: cuidar la base de la historia
+
+Analizar y comunicar datos exige disciplina. Los datos se procesan e interpretan antes de compartirlos, y por eso están expuestos a sesgos cognitivos y falacias lógicas que distorsionan o debilitan la base de la historia. 
+
+Un **sesgo** es un error mental automático (cómo piensas). 
+
+Una **falacia** es un error lógico en un argumento (cómo razonas o discutes).
+
+Sherlock Holmes ya avisaba de que es un error capital teorizar antes de tener datos, porque uno acaba retorciendo los hechos para que encajen con la teoría.
+
+TipoNombreQué es
+SesgoDe confirmaciónBuscar y aceptar solo la evidencia que respalda lo que ya creemos, ignorando la contraria
+SesgoDe supervivenciaCentrarse solo en lo que tuvo éxito o sobrevivió, ignorando lo que falló
+SesgoMaldición del conocimientoAsumir que los demás tienen el contexto necesario para entender lo que comunicamos
+FalaciaDe correlaciónInterpretar erróneamente eventos coincidentes como causa y efecto
+FalaciaDel francotirador de TexasDar significado a un conjunto aleatorio de coincidencias, hasta que parezca tener sentido
+FalaciaDe generalización apresuradaHacer una afirmación amplia sin datos suficientes y no sesgados que la justifiquen
+
+### Análisis exploratorio frente a explicativo
+
+Explorar y explicar son dos trabajos distintos, y confundirlos es la raíz de muchos errores.
+
+Tipo de análisisExploratorioExplicativo
+ObjetivoEntenderComunicar
+AudienciaNo hay: el propio analistaOtras personas
+Familiaridad con los datosAltaBaja
+Foco visualFlexibilidad y velocidadSimplicidad, claridad y cohesión
+NarrativaDesconocidaConocida
+Resultado esperadoInsightAcción
+
+Por eso una data story se desarrolla en dos pasos: primero se explora, para llegar al insight, y después se explica a la audiencia.
+
+### Tres errores: parecen data stories, pero no lo son
+
+Tres errores comunes producen algo que parece una data story sin serlo.
+
+- **Error 1: comunicar el insight «a capón».** Típico de perfiles técnicos: el insight es evidente tras explorar y se supone que la audiencia lo verá sola, así que se descuidan la narrativa y los visuales. *Señal de alarma:* sentir que los datos hablan por sí mismos.
+- **Error 2: usar solo los datos que avalan una historia predefinida.** Típico de perfiles de negocio: se ignora lo que contradice la historia. *Señal de alarma:* conocer la narrativa antes de mirar los datos.
+- **Error 3: visualizar los datos solo de forma llamativa.** Gráficos bonitos, sin insight ni narrativa, que añaden ruido. *Señal de alarma:* estar más centrado en la herramienta que en los datos.
+
+Los tres se evitan con lo que ya hemos visto: partir de una audiencia y de un insight claros, y dejar que los datos puedan contradecirte.
+
+## Los seis pasos, en una pregunta cada uno
+
+Si hay que quedarse con una sola cosa de cada paso, que sea la pregunta que obliga a hacer.
+
+PasoLa pregunta
+1. Entender el contexto¿Para quién es, qué quiero que haga y con qué pruebas?
+2. Elegir una visualización efectiva¿Qué gráfico responde a mi pregunta?
+3. Eliminar ruido¿Qué sobra?
+4. Enfocar la atención¿Dónde quiero que mire la audiencia?
+5. Pensar como un diseñador¿Cómo hago que se entienda y se acepte?
+6. Contar una historia¿En qué orden lo cuento y qué quiero que pase después?
+
+Este artículo se basa en el método de seis pasos de Cole Nussbaumer Knaflic (*Storytelling with Data*, Wiley, 2015) y en el arco narrativo y el análisis explicativo de Brent Dykes (*Effective Data Storytelling*, Wiley, 2020), a partir de las clases de Luis Belaúnde.
+
 ### Prototipar con IA: de la idea a algo que se puede probar
 URL: https://isabelamrein.com/es/blog/prototipar-con-ia/
 Resumen: Qué cambia al construir software con IA: describir, observar y ajustar, cómo hacer un encargo que se pueda comprobar y qué es un PRD, con esquemas y ejemplos.
@@ -563,6 +1099,540 @@ This project collects what I learn in my master's in Data Science and generative
 - **In my own words.** Classes and slides are my starting point, but every entry is written in my own words, with examples I build myself.
 - **With small projects.** If I can't build something small with an idea, I probably haven't understood it yet. Some live on their own page, like the [recycling classifier](https://isabelamrein.com/en/projects/recycling-classifier/).
 - **With mistakes in plain sight.** What goes wrong usually teaches more than what goes right.
+
+### How to tell a story with data (1/3): context and chart
+URL: https://isabelamrein.com/en/blog/data-storytelling-1-context-and-chart/
+Resumen: Part one of a three-part guide to getting started with data storytelling: why stories work, the context (audience, goal, data and the Big Idea) and how to choose the chart that answers your question.
+
+A good analysis is worth little if nobody acts on it, and telling data as a story helps get things moving. This guide, in three parts, walks through the six steps of Cole Nussbaumer Knaflic's method with examples and drawings for people just starting out.
+
+In this first part: why stories work, who you are talking to and what you want them to do, and how to choose the chart that answers your question.
+
+## Why tell data as a story
+
+Psychologist Gary Klein defines an insight as the discovery of a new pattern, an unexpected change in how we understand things. Without action, an insight is just an interesting fact with potential value.
+
+Telling it as a story helps something move. In an experiment by Professor Chip Heath, with one-minute talks about crime, only 5% of the audience remembered a statistic, while 63% remembered the stories.
+
+
+
+In two versions of the same fundraising message, talking about a seven-year-old girl, Rokia, doubled the average donation: $2.38 against $1.14 when it talked about millions of people affected.
+
+
+
+This is called *data storytelling*: communicating the result of an analysis in simple terms, with visual and narrative techniques, to influence a decision or an action. Brent Dykes sums it up in three ingredients that do different things when combined two at a time:
+
+- **Data and narrative** explain.
+- **Data and visuals** enlighten.
+- **Narrative and visuals** engage the audience.
+- **All three together** drive change.
+
+To get there, the method has six steps, from Cole Nussbaumer Knaflic.
+
+
+
+This first part covers the first two: understanding the context and choosing the chart. The first sets who and what for the other five.
+
+## Step 1: understand the context
+
+Before opening any charting tool you need to know who you are talking to, what you want them to do and with what evidence. All under one rule: persuading is not manipulating.
+
+Specifically, before building a data story it helps to answer three questions:
+
+- Who is your audience, what do they know and what do they care about?
+- What is your goal: what do you want them to understand and which decision or action do you want to influence?
+- How do the available data support your message?
+
+### The audience: who they are and what matters to them
+
+The first question is who will listen or read, what they already know and what matters to that person. The better you know them, the less you have to guess what to explain and what to leave out.
+
+It also matters whether they know you and what the relationship is. If not, the story has to justify why it deserves their attention before asking anything of them.
+
+There is one more reason to think about the audience: we hear statistics, but we feel stories. An insight resting on figures alone rarely convinces a sceptical audience. A good story grabs attention and helps people remember, as long as it is relevant to the topic.
+
+A trick from the Big Idea worksheet, which you will see below: if you had to reduce the audience to a single person, who would it be?
+
+### The goal: what you want to happen next
+
+The second question is why you are telling the story: what you want them to understand and which decision or action you want to influence. A report that only informs stays at interesting data.
+
+If you speak to very different groups, it is hard to hit the mark with a single message. The solution is divide and conquer: one story for each group, with its own goal.
+
+### The data: do they really back your message?
+
+The third question puts a limit on the first two: the data must support what you tell. Four rules follow:
+
+- Select the evidence that supports your conclusions.
+- Visualise the data so the evidence is clear and understandable.
+- Don't ignore the data that contradicts your argument.
+- If the evidence doesn't support your conclusion, reconsider the story you are telling.
+
+This is the difference between persuading and manipulating. Persuading is showing the evidence clearly, including what doesn't favour you. Manipulating is hiding it.
+
+### The format: live or written
+
+The format shapes how the story is designed, so it is decided early. A live presentation and a written document ask for almost opposite things.
+
+AspectLive presentationWritten document
+Control over audience and narrativeMoreLess: you don't control how the content is consumed
+Level of explanatory detailLowerHigher
+Who gives the explanationsThe presenterThe content itself
+
+In a written document you are not there to clear up doubts, so the content must be understandable on its own. Live, you can lean on voice and rhythm, and the chart can be simpler.
+
+### When is a data story worth it?
+
+Not every analysis needs a story. According to Brent Dykes, it makes sense when the insight has high potential and is also hard to accept: uncomfortable, disruptive, unexpected, complex, risky, costly or counterintuitive.
+
+If the insight is expected, simple or intuitive, the audience accepts it without help and a story is unnecessary. If it has little potential, it isn't worth the effort of telling it either.
+
+
+
+### Two tools to frame the context
+
+Two exercises force you to be specific. Both aim to answer the “so what?”.
+
+- **Your story in 3 minutes:** pinning down and writing the essentials of the story, the “so what?”.
+- **The Big Idea:** that “so what?” summed up in a single sentence.
+
+To count as a Big Idea, the sentence must meet three conditions: articulate your unique point of view, convey what is at stake and be a complete sentence.
+
+It is worked on with a sheet that asks the questions in order: who your audience is (and, if it were a single person, who), what matters to them, what action they need to take, and what is at stake, both the benefits if they act and the risks if they don't. The sentence comes out last.
+
+An example, based on one worked in class. A BI and reporting team in a company produces social media reports, each person with a different tool, and quality and turnaround vary a lot depending on who does them.
+
+Worksheet questionExample answer
+AudienceThe BI, reporting and analytics teams, and the technology leadership
+If it were one personWhoever leads the BI and reporting team
+What matters to themGetting more from the data, producing insights that bring real value and keeping their internal customers satisfied
+Action they need to takeAccept that there is no optimal tool today for analysing social media and approve the budget to buy one
+Benefits if they actConsistent report quality, highly skilled people freed up for more complex projects and a happier team
+Risks if they don'tA poor image for the team because of uneven reports, weak insights that end in poor campaign results and more difficulty reaching goals
+
+And the resulting Big Idea, in a single sentence: “Let's invest in a specialised social media analytics tool to improve the turnaround and the quality of the insights that reporting delivers to Social Media, and so optimise their investments”.
+
+Notice that the sentence has a point of view (we should invest), says what is at stake (turnaround, quality and investment) and is understood without context.
+
+### Storyboard: think before opening the computer
+
+With the context clear, the last step of the context is planning the structure of the story. It is called *storyboarding* and has three stages:
+
+1. **Brainstorm:** dump all the ideas, unfiltered.
+2. **Edit the ideas:** keep the ones that tell the story.
+3. **Get feedback to refine:** show it to someone before building anything.
+
+It is best done with sticky notes, because post-its:
+
+- stop you from using the computer without thinking,
+- force you to put the content concisely,
+- and let you reorganise the flow of the story just by moving them.
+
+## Step 2: choose an effective visual
+
+The same data can be told in very different ways, and not all of them help people understand. A classic example is Napoleon's Russian campaign (1812–1813), which can be seen as a data table, as a dashboard with several charts, as the map drawn by Charles Joseph Minard in 1869, as its redesign by Joel Katz or as an executive summary: of those who set out, 98% died and 2% survived.
+
+Minard's map is said to be perhaps the best statistical graphic ever made. A single drawing holds the army's route, how many soldiers were left on each leg and the temperature.
+
+
+
+In the sketch, the outbound band narrows and the return band almost vanishes. That shows at a glance what a number alone (“98% died”) doesn't: on which legs the soldiers were lost.
+
+Choosing the right chart is the second step, and it starts by asking what you want the audience to see.
+
+### Seven chart families
+
+To choose, it helps to think in families, because each answers a different question. There are seven broad categories of charts for professional use.
+
+FamilyWhat it shows
+ComparisonSimilarities and differences between items or categories
+TrendBehaviour or performance over time
+CompositionThe relative sizes of the parts of a whole
+RelationshipHow variables relate, to spot outliers, correlations and clusters
+DistributionHow often values occur across a range, their spread and their shape
+SpatialData on maps, to reveal patterns, behaviours and outliers
+FlowThe movement from one set of values to another through nodes, links or stages
+
+
+
+### The question decides the chart
+
+There is no single correct option when choosing a chart. The “right” chart depends on the question, not just on the data.
+
+With the same table of monthly sales by product, from January to April, three different questions can be asked, and each calls for its own chart.
+
+QuestionWhat is drawnFamily
+Which category sells the most?Total sales by productComparison
+How do sales evolve each month?Monthly sales by productTrend
+What share does each category represent?Composition of total salesComposition
+
+### Axes: bars from zero, lines with judgement
+
+They sound like rules, but they have nuances. “Charts must have a zero baseline” is false, though with one important exception.
+
+- **In a bar chart, the axis must always start at 0.** What is compared is the length of each bar, and if the axis is cut, differences are exaggerated.
+- **In a line chart it isn't always needed.** If starting at zero makes interpretation harder, start the axis at a logical value.
+
+An example with made-up data: the percentage of visitors who buy on each day of a week, between 3.1% and 3.4%. With the axis from 0 the line looks flat; with the axis between 3.0% and 3.5% you can see how it moves each day.
+
+If you need both, there are charts with a detail box (*inset charts*): the full chart and a zoom of the section that matters.
+
+
+
+### Familiarity versus novelty
+
+A familiar chart is understood without explanation; a novel one may tell the same thing better, but people have to be taught how to read it. Three alternatives to bars were covered.
+
+Instead of…Try…What it is
+BarsLollipop or dotsA dot at the end of a line, instead of a bar
+Grouped barsDumbbellOne dot per period, joined by a line
+Grouped barsSlopeOne line per item between two moments
+
+
+
+And four more charts worth knowing:
+
+
+
+### Pie charts: there is almost always a better option
+
+Pie charts are popular, but there is almost always a better option. Here is the case:
+
+ProsCons
+Shows at a glance how the parts relate to the total (100%)Slices of similar size are hard to compare; with bars it is immediate
+Works with few categories and big differences between themA poor choice for trends, in percentages or absolute values: lines or stacked bars are better
+Fine when exact comparison doesn't matter and it is a single momentSpoiled by 3D, dozens of slices or percentages that don't add up to 100
+
+### An exercise: the survey, before and after
+
+A survey of 1,250 customers who rated a phone catalogue before and after it was expanded, each choosing between very bad, bad, indifferent, good and very good. The first analysis was two pie charts, one per moment, and it was hard to see what had changed.
+
+The improvement went through four versions:
+
+1. **Grouped bars,** with before and after for each opinion. You can compare now, but that is ten bars.
+2. **100% stacked bars.** Just two bars, and at a glance you see the positive part grow.
+3. **Slope chart,** one line per opinion, with the message written on the chart itself.
+4. **No chart:** a sentence and a big number. “After the expansion, 68% of customers rated the catalogue positively, against 44% before”.
+
+The insight is that opinion moved from indifference to positive. Before, the majority (40%) were merely indifferent; afterwards, more customers rated it good (30%) or very good (38%). The chart's title says the same: “The catalogue expansion has been a success”.
+
+
+
+The slope chart shows at once what falls, indifference, and what rises, the positive.
+
+In the [second part](../data-storytelling-2-clutter-and-focus/) it is time to remove what is left over in the chart and lead the eye to what matters.
+
+### How to tell a story with data (2/3): clutter and focus
+URL: https://isabelamrein.com/en/blog/data-storytelling-2-clutter-and-focus/
+Resumen: Part two of the data storytelling guide: how to remove clutter and cognitive load from a chart and how to direct attention with preattentive attributes and colour, with visual exercises.
+
+This is the second part of a three-part guide on how to tell a story with data. In the [first](../data-storytelling-1-context-and-chart/) we saw who a story is told to and how to choose the chart. Now comes the hardest bit: removing what is left over and directing the audience's eye.
+
+
+
+## Step 3: eliminate clutter
+
+Clutter is anything that makes understanding harder or adds cognitive load, also called *chartjunk*.
+
+You can recognise it in several ways:
+
+- Visual elements that take up space, distract and add no information.
+- Lack of visual order.
+- Non-strategic use of contrast.
+
+And you fight it with three habits of order:
+
+- Make the most of white space.
+- Align horizontally and vertically.
+- Avoid diagonals.
+
+### Cognitive load: three types, three tactics
+
+Cognitive load is the mental effort needed to learn new information. The question is what to do with the load of our data communications: maximise it, minimise it or manage it? It depends on which type of load it is.
+
+
+
+### Data makes clutter too
+
+We often have more data than we need to tell a story, and we tend to overestimate by 2 to 4 times the information needed to make a decision or tell a data story. It is best not to overwhelm the audience with all the results of the exploratory analysis.
+
+### An exercise: one chart, before and after
+
+Last year, two people on a BI and reporting team left and were not replaced. An intern made a line chart in Excel with the requests received and processed each month, to show the impact on productivity. What should be removed or changed?
+
+The improvement was made step by step, removing one element at a time:
+
+1. **Remove the chart border and the gridlines.**
+2. **Remove the markers** on each point.
+3. **Clean up the axes:** abbreviated months and no decimals (300 instead of 300.00).
+4. **Label the lines directly** (received, processed) and remove the legend.
+5. **Give each label the colour of its line.**
+
+
+
+The result is the same chart with much less to look at. And it sets the ground for the next step, which is directing attention to what matters.
+
+## Step 4: focus attention
+
+We see with the brain, not just with the eyes. Visual perception is selective, and attention and working memory are limited. The more information arrives at once, the greater the cognitive load, and when several elements compete it is hard to identify what really matters.
+
+That is why an effective data story directs the audience's attention: it uses visual contrast and hierarchy to highlight the key findings and presents information progressively.
+
+### Preattentive attributes
+
+Some visual features are processed by the brain without conscious effort, in under 500 milliseconds. They are the preattentive attributes, and they are the tool for directing the eye. They fall into four families.
+
+
+
+- **Colour:** hue and intensity.
+- **Form:** length, width, orientation, curvature, size, shape, marks and enclosure.
+- **Motion:** what moves draws the eye.
+- **Position:** spatial grouping and position in the plane.
+
+A simple test shows it. If you are asked to count how many fives there are in a table of grey numbers, you have to look for them one by one. If the fives are bold and black, they appear instantly.
+
+
+
+### Colour: the most strategic attribute
+
+Used sparingly, colour is the most strategic tool for capturing and directing attention. In data visualisation it is used in five ways.
+
+UseWhat it is for
+SequentialValues ordered from low to high, with a single hue at different intensities
+DivergingValues that move apart in two directions from a neutral midpoint
+CategoricalUnordered categories, each with its own colour
+To highlightOne accent on the key element, with the rest in grey
+To alertA warning colour, such as red, for what needs attention
+
+And four good practices:
+
+- **The same colour for the same variable,** in every chart, so the audience doesn't have to relearn the legend.
+- **Grey is the most important colour.** It pushes what isn't the message into the background and lets a single accent stand out. With many coloured lines you see nothing; with all in grey and one in colour, you see which one matters.
+- **Intuitive colours,** the ones the audience associates without thinking: the forest in green and the lake in blue.
+- **Don't use a sequential palette for categories, or the other way round.** A scale of blues, light to dark, suggests an order that a list of people's names doesn't have.
+
+### A curiosity: colour blindness
+
+Something we learned in the course and that is almost never taken into account day to day: around 8% of men and 0.5% of women have some form of colour blindness, such as protanopia or deuteranopia, and the most problematic combinations are red with green, green with brown and blue with purple. There is no need to obsess. It is only worth it when you know in advance that someone in your audience has it; in that case, lean on shape or position as well, not on colour alone.
+
+### An exercise: the requests chart, now with focus
+
+We continue with the chart of requests received and processed from the previous step, already clean. The question now is how to draw attention so it helps justify new hires. The sequence was this:
+
+1. **Make everything grey,** to remove the competition between the two lines.
+2. **Highlight with an accent** the line that matters, processed, and leave received in grey.
+3. **Add the figures** for each point.
+4. **Keep only the figures that count,** those of the months when the gap between the two lines opens.
+5. **Shade that difference,** which is exactly what the team can't handle, and remove the figures.
+
+
+
+The result focuses the eye on the distance between what comes in and what gets processed. The design still needs care, which is the next step.
+
+In the [third part](../data-storytelling-3-design-and-narrative/) we design the chart so it is understood and accepted, and turn it into a story with a beginning, middle and end.
+
+### How to tell a story with data (3/3): design and story
+URL: https://isabelamrein.com/en/blog/data-storytelling-3-design-and-narrative/
+Resumen: Part three of the data storytelling guide: designing so it is understood and accepted, and building the narrative arc with tension, a hero and titles that say what to take away. It closes with one question per step.
+
+This is the third and last part of the guide on how to tell a story with data. We start from a clean chart with focus, like the one in the [second part](../data-storytelling-2-clutter-and-focus/), and take it all the way: designing it so the audience accepts it and telling it with a structure that holds interest.
+
+
+
+## Step 5: think like a designer
+
+Form follows function. The function is what we want the audience to do with the data; the form, the best way to visualise it to achieve that.
+
+To get the form right it helps to apply three concepts from traditional design: affordances, accessibility and aesthetics. And the goal is **acceptance:** that the audience the chart is aimed at accepts it.
+
+### Affordances: saying how to read the chart
+
+These are the cues that tell the audience how to interact with the chart. They highlight what matters, remove distractions and create hierarchy of information.
+
+- **Highlight what matters:** bold, italics and underline; capitals and typeface; size, colour and inversion.
+- **Remove distractions:** decide what to remove or not to highlight, avoid *chartjunk*, give only the context needed and look after the details. A helpful question: “would anything change if I remove this?”.
+- **Create hierarchy:** send secondary elements to the background with a light grey.
+
+> “Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away.” — Saint-Exupéry
+
+### Accessibility: understood without effort
+
+Accessibility is design usable by people with a range of technical skills. A visualisation that is hard to understand is badly designed, because it doesn't meet the audience's needs.
+
+- **Don't complicate more than needed:** legible, clean and sharp, with simple language and no unnecessary complexity.
+- **Text is a good friend:** it serves to label, explain, reinforce, highlight, recommend and tell a story. Charts and axes need titles, and the conclusion is stated clearly.
+
+### Aesthetics: making it good-looking
+
+The most attractive designs are perceived as easier to use and are accepted more readily, so it is worth “making it pretty”. A good source is looking for inspiration and imitating. Three habits help: use colour with care, pay attention to alignment and make use of white space.
+
+### Acceptance: the audience adopts it
+
+A visualisation is only effective if the audience it is aimed at accepts it. To get there it helps to communicate the advantages of the new approach, show both versions together, offer several options and ask for opinions, and win over prominent members of the audience.
+
+### An exercise: from the focused chart to the report for management
+
+The chart with focus now has to go with a report for management asking to approve two hires. The design went through three changes:
+
+1. **Lighten the chart:** axes and references in a soft grey, so the two lines are what matters.
+2. **Add text where it is needed:** a title for the vertical axis and a subtitle saying what is shown.
+3. **Put the message on the chart itself:** a title saying what is asked (approve hiring two people), a supporting sentence, a vertical mark at the month of the departures, a note saying what happened afterwards and the data source at the bottom.
+
+
+
+It is what separates a chart that informs from one that helps decide.
+
+## Step 6: tell a story
+
+The sixth step is what is told and in what order. Narrative structure is the words, spoken or written, that tell the story in an order that makes sense and get people to pay attention.
+
+### Classic structures, adapted to data
+
+Classic dramatic structures can be adapted to data storytelling. Brent Dykes cites three:
+
+- Aristotle's tragedy (beginning, middle and end)
+- Freytag's pyramid (exposition, inciting incident, climax and resolution)
+- Campbell's hero's journey (departure, initiation and return).
+
+From these comes an arc designed for data.
+
+### The narrative arc of a data story
+
+The arc has four moments. Between them, tension rises to the climax and falls afterwards.
+
+
+
+- **Frame and hook:** background on the current situation and the characters, and a hook that grabs attention.
+- **Rising insights:** data that helps dig deeper into the problem or the opportunity.
+- **Aha moment:** the main finding or central insight. It is the climax.
+- **Solution and next steps:** possible options and recommendations.
+
+With each moment the audience's knowledge grows and the likelihood that they act increases.
+
+### How to build the arc, step by step
+
+The arc is built starting from the end. There are four steps.
+
+1. **Identify the insight, the Aha moment.** It is the climax, and starting from it helps confirm the insight deserves a story and plot the path to the conclusion. It has to pass the “so what?” test, is articulated as a Big Idea and, if it has monetary value, is stated with its figure.
+2. **Set up the beginning, with hook and frame.** The hook quickly grabs attention with a key observation that sparks interest. The frame gives enough context for the audience to get their bearings and be on the same page. If the frame isn't concise and direct, there is a risk of losing interest before reaching the hook.
+3. **Select the rising insights.** The *story points* are chosen with four questions: which data establish crucial context? Will we be able to answer questions with our findings? Which were unexpected? Which can be removed without harming the narrative?
+4. **Drive action.** Create a sense of urgency, identify the solution and next steps, and give the cost of not deciding to motivate. It helps to leave time for questions, which can be key to getting acceptance. And if the audience doesn't share your assessment, the data story will at least have given a new perspective.
+
+*Story points* are the key *data points* that give body to the story. Only a small part of the data from the exploratory analysis becomes story points, and most are the findings that caught the most attention.
+
+### An example: falling sales
+
+Brent Dykes illustrates it with an e-commerce company. Each moment of the arc answers a question.
+
+MomentQuestion it answers
+Frame and hookWhat is the status quo? What changed unexpectedly?
+Rising insight 1What influenced or contributed to the change?
+Rising insight 2What other supporting data is needed or useful?
+Aha momentWhat is the impact if nothing changes?
+Solution and next stepsWhat are the options? What is the best action to take?
+
+In the example, the Aha moment is the impact of doing nothing: 38% lower sales by the end of the fourth quarter. A finding with monetary value gains a lot when it is stated with its figure.
+
+### Tension
+
+Tension is what makes the audience want to keep listening. It can be added with three tactics from the “2+2” theory, which consists of not handing everything to the audience and letting them put the pieces together.
+
+- **What happened next?** We show what has happened and ask the audience to predict what followed.
+- **Fill in the blanks.** We don't reveal all the data and ask the audience to estimate it.
+- **Do you see what I see?** We present a chart without highlighting or annotating anything and ask what they see.
+
+
+
+### The hero
+
+A story needs a protagonist. Humanising data is showing the faces behind the numbers: the most useful data is usually based on people's behaviour, and the data machines generate can be linked to humans.
+
+The hero is the one who matters to the audience. In online marketing they are the visitors, for a sales team the customers and for human resources the employees.
+
+### The data trailer
+
+With an impatient executive who says “just give me the numbers”, a *data trailer* works: a short preview to spark interest and get permission to tell the full data story. If they answer “tell me more”, you move on to the rising insights. And if the story is good, executives tend to want to share it with the whole organisation.
+
+### The narrative: how it is told
+
+Narrative flow is the path along which you lead the audience, with spoken or written words. There are two usual ways to walk it:
+
+- **Chronological:** problem, collect data, analyse data, emerging conclusion and recommend an action.
+- **Start with the end:** the call to action first and then argument 1, argument 2…
+
+It also changes with the audience's participation.
+
+AspectWritten reportLive presentation
+AudienceAlone with the documentWith you
+The “so what?”Made clear with textMade clear with words
+ResourcesTakeaway titles on the chartsImages that reinforce the message
+Repetition—Helps move information from short-term to long-term memory
+
+### An exercise: takeaway titles
+
+A *takeaway* title says what to take away from the chart, not what it is about. In the exercise, a telesales department had a chart with the contracts, calls and conversion rate for each month of 2025. A different title had to be written for each measure:
+
+- **Contracts:** “The number of contracts won has fallen over the year”.
+- **Calls:** “December calls were almost half of January's”.
+- **Conversion rate:** “The conversion rate has dropped to worrying levels over the year”.
+
+
+
+All three are true, but they tell different stories, and the question is which to go with. It depends on what you want the audience to do: the second talks about effort, and the third about effectiveness.
+
+### Biases and fallacies: looking after the base of the story
+
+Analysing and communicating data takes discipline. Data is processed and interpreted before it is shared, and so it is exposed to cognitive biases and logical fallacies that distort or weaken the base of the story.
+
+A **bias** is an automatic mental error (how you think). A **fallacy** is a logical error in an argument (how you reason or argue).
+
+Sherlock Holmes already warned that it is a capital mistake to theorise before having data, because one ends up twisting the facts to fit the theory.
+
+TypeNameWhat it is
+BiasConfirmationLooking for and accepting only the evidence that supports what we already believe, ignoring the rest
+BiasSurvivorshipFocusing only on what succeeded or survived, ignoring what failed
+BiasCurse of knowledgeAssuming others have the context needed to understand what we communicate
+FallacyCorrelationMistaking coincident events for cause and effect
+FallacyTexas sharpshooterGiving meaning to a random set of coincidences until it seems to make sense
+FallacyHasty generalisationMaking a broad claim without enough unbiased data to justify it
+
+### Exploratory versus explanatory analysis
+
+Exploring and explaining are two different jobs, and mixing them up is the root of many mistakes.
+
+Type of analysisExploratoryExplanatory
+GoalUnderstandCommunicate
+AudienceNone: the analystOther people
+Familiarity with the dataHighLow
+Visual focusFlexibility and speedSimplicity, clarity and cohesion
+NarrativeUnknownKnown
+Expected outcomeInsightAction
+
+That is why a data story develops in two steps: first you explore, to reach the insight, and then you explain it to the audience.
+
+### Three mistakes: they look like data stories, but aren't
+
+Three common mistakes produce something that looks like a data story without being one.
+
+- **Mistake 1: dumping the insight.** Typical of technical profiles: the insight is obvious after exploring and the audience is assumed to see it alone, so narrative and visuals are neglected. *Warning sign:* feeling that the data speak for themselves.
+- **Mistake 2: using only the data that back a predefined story.** Typical of business profiles: what contradicts the story is ignored. *Warning sign:* knowing the narrative before looking at the data.
+- **Mistake 3: visualising the data only to look striking.** Pretty charts, with no insight or narrative, that add clutter. *Warning sign:* being more focused on the tool than on the data.
+
+All three are avoided with what we have already seen: start from a clear audience and insight, and let the data be able to contradict you.
+
+## The six steps, one question each
+
+If you keep only one thing from each step, let it be the question it makes you ask.
+
+StepThe question
+1. Understand the contextWho is it for, what do I want them to do and with what evidence?
+2. Choose an effective visualWhich chart answers my question?
+3. Eliminate clutterWhat can go?
+4. Focus attentionWhere do I want the audience to look?
+5. Think like a designerHow do I make it understood and accepted?
+6. Tell a storyIn what order do I tell it and what do I want to happen next?
+
+This article is based on Cole Nussbaumer Knaflic's six-step method (*Storytelling with Data*, Wiley, 2015) and on Brent Dykes's narrative arc and explanatory analysis (*Effective Data Storytelling*, Wiley, 2020), from the classes of Luis Belaúnde.
 
 ### Prototyping with AI: from idea to something you can test
 URL: https://isabelamrein.com/en/blog/prototyping-with-ai/
